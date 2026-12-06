@@ -1,0 +1,344 @@
+location_id,item_id,description,category,critical,action,current_par,suggested_par,change,pack_qty,review_days,lead_days,service_level_pct,z,mean_daily,sd_daily,demand_cover,safety_stock,risk_now_pct,risk_after_pct,stockouts_window,on_hand,days_of_supply,unit_cost,par_value_change,annual_holding_change,notes
+ED-1,IT1114,"Indwelling catheter tray, 16 Fr",urology,N,raise,10,20,10,10,2,2,95,1.645,1.571,1.661,6.29,5.46,13.2,0.0,7,3,1.9,14.50,145.00,36.25,"ran out 7 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1065,"Blood culture bottle set, aerobic and anaerobic",specimen_collection,Y,raise,8,12,4,1,1,1,99,2.326,2.264,2.118,4.53,6.97,12.3,0.6,25,7,3.1,11.40,45.60,11.40,"ran out 25 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1129,Thermometer probe cover,monitoring,N,raise,8,10,2,2,2,2,95,1.645,1.187,1.210,4.75,3.98,9.0,1.5,7,3,2.5,4.10,8.20,2.05,"ran out 7 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1025,"Gauze sponge, 4 x 4 in, sterile",wound_care,N,raise,30,40,10,10,1,2,95,1.645,6.495,3.799,19.48,10.82,5.5,0.1,8,19,2.9,0.31,3.10,0.78,"ran out 8 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1078,Rapid antigen test swab kit,specimen_collection,N,add to par,0,5,5,5,1,1,95,1.645,0.055,0.229,0.11,0.53,100.0,0.0,1,0,0.0,9.50,47.50,11.88,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1081,"Exam gloves, nitrile, medium",infection_prevention,N,review,16,14,-2,2,1,1,95,1.645,3.593,2.380,7.19,5.54,0.4,2.1,3,6,1.7,6.20,-12.40,-3.10,"ran out 3 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 0.4); check the reorder point, lead time and demand spikes"
+4W-MS,IT1082,"Exam gloves, nitrile, large",infection_prevention,N,review,14,12,-2,2,1,1,95,1.645,2.945,2.188,5.89,5.09,0.4,2.4,3,5,1.7,6.20,-12.40,-3.10,"ran out 3 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 0.4); check the reorder point, lead time and demand spikes"
+3E-ICU,IT1030,Sacral foam dressing,wound_care,N,review,10,10,0,10,1,2,95,1.645,1.044,1.282,3.13,3.65,0.1,0.1,3,8,7.7,11.25,0.00,0.00,"ran out 3 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 0.1); check the reorder point, lead time and demand spikes"
+3E-ICU,IT1075,Biohazard specimen bag,specimen_collection,N,review,20,20,0,10,1,1,95,1.645,4.341,2.933,8.68,6.82,0.3,0.3,3,13,3.0,0.08,0.00,0.00,"ran out 3 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 0.3); check the reorder point, lead time and demand spikes"
+4W-MS,IT1006,"Extension set, 7 in",iv_therapy,N,review,20,20,0,10,1,1,95,1.645,4.440,3.078,8.88,7.16,0.5,0.5,3,12,2.7,1.10,0.00,0.00,"ran out 3 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 0.5); check the reorder point, lead time and demand spikes"
+4W-MS,IT1010,"Saline flush syringe, 10 mL",iv_therapy,N,review,30,30,0,10,1,1,95,1.645,7.110,4.095,14.22,9.52,0.3,0.3,4,6,0.8,0.42,0.00,0.00,"ran out 4 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 0.3); check the reorder point, lead time and demand spikes"
+ED-1,IT1010,"Saline flush syringe, 10 mL",iv_therapy,N,review,10,10,0,10,1,1,95,1.645,2.319,1.800,4.64,4.19,1.8,1.8,6,5,2.2,0.42,0.00,0.00,"ran out 6 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 1.6); check the reorder point, lead time and demand spikes"
+ED-1,IT1041,"Non-adherent pad, 3 x 4 in",wound_care,N,review,10,10,0,10,1,2,95,1.645,1.066,1.245,3.20,3.55,0.1,0.1,3,4,3.8,0.21,0.00,0.00,"ran out 3 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 0.1); check the reorder point, lead time and demand spikes"
+ED-1,IT1075,Biohazard specimen bag,specimen_collection,N,review,10,10,0,10,1,1,95,1.645,2.451,1.852,4.90,4.31,2.6,2.6,11,6,2.4,0.08,0.00,0.00,"ran out 11 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 2.3); check the reorder point, lead time and demand spikes"
+ED-1,IT1093,"Sterile gloves, size 7.0",infection_prevention,N,review,10,10,0,10,1,1,95,1.645,1.824,1.623,3.65,3.78,0.3,0.3,5,7,3.8,0.92,0.00,0.00,"ran out 5 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 0.3); check the reorder point, lead time and demand spikes"
+ED-1,IT1104,Male urinal,patient_care,N,review,5,5,0,5,1,1,95,1.645,0.967,1.206,1.93,2.81,3.6,3.6,9,1,1.0,1.15,0.00,0.00,"ran out 9 times in the window; demand while out is not recorded, so this suggestion is a floor; more stockouts than the model expects at this par (about 3.3); check the reorder point, lead time and demand spikes"
+3E-ICU,IT1016,Infusion pump tubing set,iv_therapy,N,lower,50,15,-35,5,1,1,95,1.645,3.473,2.424,6.95,5.64,0.0,0.9,0,39,11.2,9.60,-336.00,-84.00,
+3E-ICU,IT1114,"Indwelling catheter tray, 16 Fr",urology,N,lower,30,10,-20,10,2,2,95,1.645,0.703,0.738,2.81,2.43,0.0,0.0,0,22,31.3,14.50,-290.00,-72.50,
+4W-MS,IT1142,Paracentesis kit,procedure,N,lower,10,5,-5,5,7,3,95,1.645,0.077,0.307,0.77,1.59,0.0,0.0,0,10,130.0,47.30,-236.50,-59.13,
+4W-MS,IT1133,"Glucose test strips, vial of 50",monitoring,N,lower,16,4,-12,2,1,2,95,1.645,0.495,0.780,1.48,2.22,0.0,3.1,0,14,28.3,18.40,-220.80,-55.20,
+3E-ICU,IT1082,"Exam gloves, nitrile, large",infection_prevention,N,lower,50,18,-32,2,1,1,95,1.645,4.615,3.172,9.23,7.38,0.0,2.5,0,30,6.5,6.20,-198.40,-49.60,
+4W-MS,IT1114,"Indwelling catheter tray, 16 Fr",urology,N,lower,30,20,-10,10,2,2,95,1.645,1.615,1.428,6.46,4.70,0.0,0.0,0,21,13.0,14.50,-145.00,-36.25,
+3E-ICU,IT1134,Safety lancet,monitoring,N,lower,14,4,-10,2,1,2,95,1.645,0.495,0.835,1.48,2.38,0.0,4.1,0,12,24.3,9.60,-96.00,-24.00,
+4W-MS,IT1016,Infusion pump tubing set,iv_therapy,N,lower,25,15,-10,5,1,1,95,1.645,3.879,2.832,7.76,6.59,0.0,3.5,0,15,3.9,9.60,-96.00,-24.00,
+ED-1,IT1124,"ECG electrode, adult",monitoring,N,lower,90,30,-60,10,1,2,95,1.645,5.440,3.416,16.32,9.73,0.0,1.0,0,61,11.2,1.30,-78.00,-19.50,
+3E-ICU,IT1085,Procedure mask with ear loops,infection_prevention,N,lower,16,6,-10,2,1,1,95,1.645,1.253,1.395,2.51,3.25,0.0,3.8,0,12,9.6,5.80,-58.00,-14.50,
+ED-1,IT1081,"Exam gloves, nitrile, medium",infection_prevention,N,lower,30,22,-8,2,1,1,95,1.645,6.209,3.968,12.42,9.23,0.1,4.4,0,18,2.9,6.20,-49.60,-12.40,
+3E-ICU,IT1101,"Bath wipe pack, 8 count",patient_care,N,lower,50,20,-30,10,1,1,95,1.645,4.758,3.942,9.52,9.17,0.0,3.0,0,42,8.8,1.65,-49.50,-12.38,
+3E-ICU,IT1110,"Oral care kit, 24 hour",patient_care,N,lower,15,5,-10,5,2,1,95,1.645,0.538,0.750,1.62,2.14,0.0,0.5,0,14,26.0,4.80,-48.00,-12.00,
+ED-1,IT1125,"Pulse oximeter sensor, adult, single patient",monitoring,N,lower,12,6,-6,6,2,2,95,1.645,0.626,0.812,2.51,2.67,0.0,1.6,0,11,17.6,7.80,-46.80,-11.70,
+3E-ICU,IT1121,Catheter securement device,urology,N,lower,25,10,-15,5,2,2,95,1.645,0.846,0.954,3.38,3.14,0.0,0.0,0,20,23.6,3.10,-46.50,-11.63,
+3E-ICU,IT1053,Oxygen humidifier bottle,respiratory,N,lower,20,5,-15,5,7,2,95,1.645,0.187,0.492,1.68,2.43,0.0,1.2,0,17,91.0,2.95,-44.25,-11.06,
+ED-1,IT1006,"Extension set, 7 in",iv_therapy,N,lower,70,30,-40,10,1,1,95,1.645,6.011,4.207,12.02,9.79,0.0,0.1,0,54,9.0,1.10,-44.00,-11.00,
+ED-1,IT1032,"Transparent film dressing, 4 x 4-3/4 in",wound_care,N,lower,90,30,-60,10,1,2,95,1.645,5.593,3.750,16.78,10.69,0.0,2.1,0,66,11.8,0.72,-43.20,-10.80,
+3E-ICU,IT1128,"Blood pressure cuff, large adult",monitoring,N,lower,15,5,-10,5,3,2,95,1.645,0.209,0.435,1.04,1.60,0.0,0.0,0,14,67.1,4.20,-42.00,-10.50,
+3E-ICU,IT1008,Primary IV administration set,iv_therapy,N,lower,24,12,-12,12,1,1,95,1.645,1.484,1.456,2.97,3.39,0.0,0.0,0,18,12.1,3.40,-40.80,-10.20,
+4W-MS,IT1008,Primary IV administration set,iv_therapy,N,lower,24,12,-12,12,1,1,95,1.645,2.549,2.056,5.10,4.78,0.0,0.9,0,14,5.5,3.40,-40.80,-10.20,
+4W-MS,IT1084,"Isolation gown, universal",infection_prevention,N,lower,90,30,-60,10,1,1,95,1.645,6.209,4.370,12.42,10.17,0.0,0.2,0,64,10.3,0.68,-40.80,-10.20,
+3E-ICU,IT1133,"Glucose test strips, vial of 50",monitoring,N,lower,10,8,-2,2,2,2,95,1.645,0.835,1.148,3.34,3.78,0.2,2.1,1,10,12.0,18.40,-36.80,-9.20,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1064,Capnography sampling line,respiratory,N,lower,15,10,-5,5,2,2,95,1.645,1.319,1.134,5.27,3.73,0.0,1.9,0,11,8.3,6.90,-34.50,-8.63,
+4W-MS,IT1065,"Blood culture bottle set, aerobic and anaerobic",specimen_collection,Y,lower,14,11,-3,1,2,1,99,2.326,1.473,1.425,4.42,5.74,0.0,0.4,0,14,9.5,11.40,-34.20,-8.55,
+3E-ICU,IT1147,"Safety scalpel, no. 11",procedure,N,lower,30,10,-20,10,3,3,95,1.645,0.396,0.575,2.37,2.32,0.0,0.0,0,30,75.8,1.65,-33.00,-8.25,
+ED-1,IT1147,"Safety scalpel, no. 11",procedure,N,lower,30,10,-20,10,7,3,95,1.645,0.571,0.805,5.71,4.19,0.0,4.6,0,26,45.5,1.65,-33.00,-8.25,
+4W-MS,IT1001,IV start kit,iv_therapy,N,lower,20,10,-10,5,2,1,95,1.645,0.912,0.985,2.74,2.81,0.0,0.0,0,18,19.7,2.85,-28.50,-7.13,
+ED-1,IT1045,"Simple oxygen mask, adult",respiratory,N,lower,30,10,-20,10,1,2,95,1.645,1.011,0.972,3.03,2.77,0.0,0.0,0,19,18.8,1.40,-28.00,-7.00,
+4W-MS,IT1037,"Wound cleanser, 8 oz",wound_care,N,lower,12,6,-6,6,7,2,95,1.645,0.330,0.578,2.97,2.85,0.0,4.0,0,10,30.3,4.60,-27.60,-6.90,
+3E-ICU,IT1124,"ECG electrode, adult",monitoring,N,lower,30,10,-20,10,1,2,95,1.645,1.582,1.557,4.75,4.44,0.0,2.6,0,23,14.5,1.30,-26.00,-6.50,
+4W-MS,IT1081,"Exam gloves, nitrile, medium",infection_prevention,N,lower,14,10,-4,2,1,1,95,1.645,2.495,2.051,4.99,4.77,0.1,4.2,2,9,3.6,6.20,-24.80,-6.20,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1110,"Oral care kit, 24 hour",patient_care,N,lower,15,10,-5,5,2,1,95,1.645,0.824,1.028,2.47,2.93,0.0,0.0,0,12,14.6,4.80,-24.00,-6.00,
+ED-1,IT1026,"Gauze roll, 4 in",wound_care,N,lower,48,12,-36,12,2,2,95,1.645,1.396,1.475,5.58,4.85,0.0,1.5,0,39,27.9,0.66,-23.76,-5.94,
+4W-MS,IT1049,"Suction canister, 1200 mL",respiratory,Y,lower,20,10,-10,10,2,2,99,2.326,0.659,0.980,2.64,4.56,0.0,0.0,0,19,28.8,2.30,-23.00,-5.75,
+3E-ICU,IT1065,"Blood culture bottle set, aerobic and anaerobic",specimen_collection,Y,lower,6,4,-2,1,2,1,99,2.326,0.275,0.579,0.82,2.33,0.0,0.1,0,6,21.8,11.40,-22.80,-5.70,
+4W-MS,IT1128,"Blood pressure cuff, large adult",monitoring,N,lower,10,5,-5,5,2,2,95,1.645,0.275,0.518,1.10,1.70,0.0,0.0,0,8,29.1,4.20,-21.00,-5.25,
+4W-MS,IT1111,"Barrier cream, 4 oz",patient_care,N,lower,12,6,-6,6,2,1,95,1.645,0.857,1.028,2.57,2.93,0.0,2.7,0,8,9.3,3.25,-19.50,-4.88,
+ED-1,IT1127,"Blood pressure cuff, adult, single patient",monitoring,N,lower,15,10,-5,5,2,2,95,1.645,1.319,1.273,5.27,4.19,0.0,3.2,0,10,7.6,3.90,-19.50,-4.88,
+4W-MS,IT1134,Safety lancet,monitoring,N,lower,10,8,-2,2,1,2,95,1.645,1.220,1.237,3.66,3.52,0.2,2.1,0,5,4.1,9.60,-19.20,-4.80,
+ED-1,IT1002,"IV catheter, 18G",iv_therapy,Y,lower,20,10,-10,10,2,1,99,2.326,1.000,1.155,3.00,4.65,0.0,0.0,0,17,17.0,1.92,-19.20,-4.80,
+ED-1,IT1134,Safety lancet,monitoring,N,lower,8,6,-2,2,1,2,95,1.645,0.945,0.993,2.84,2.83,0.1,3.3,0,3,3.2,9.60,-19.20,-4.80,
+ED-1,IT1004,"IV catheter, 22G",iv_therapy,N,lower,20,10,-10,10,1,1,95,1.645,1.308,1.496,2.62,3.48,0.0,0.0,0,17,13.0,1.88,-18.80,-4.70,
+4W-MS,IT1119,"Straight catheter, 14 Fr",urology,N,lower,30,10,-20,10,2,2,95,1.645,0.527,0.848,2.11,2.79,0.0,0.0,0,23,43.6,0.85,-17.00,-4.25,
+ED-1,IT1036,"Elastic bandage, 6 in",wound_care,N,lower,30,20,-10,10,7,2,95,1.645,0.648,0.899,5.84,4.44,0.0,0.0,0,23,35.5,1.70,-17.00,-4.25,
+4W-MS,IT1053,Oxygen humidifier bottle,respiratory,N,lower,10,5,-5,5,3,2,95,1.645,0.374,0.644,1.87,2.37,0.0,1.5,0,9,24.1,2.95,-14.75,-3.69,
+ED-1,IT1001,IV start kit,iv_therapy,N,lower,10,5,-5,5,1,1,95,1.645,0.857,0.995,1.71,2.32,0.0,1.0,0,4,4.7,2.85,-14.25,-3.56,
+4W-MS,IT1124,"ECG electrode, adult",monitoring,N,lower,40,30,-10,10,1,2,95,1.645,4.286,2.857,12.86,8.14,0.0,0.0,0,20,4.7,1.30,-13.00,-3.25,
+4W-MS,IT1123,"Sterile water for irrigation, 1000 mL",urology,N,lower,12,6,-6,6,7,2,95,1.645,0.297,0.587,2.67,2.90,0.0,2.9,0,12,40.4,2.15,-12.90,-3.23,
+4W-MS,IT1083,"Exam gloves, nitrile, extra large",infection_prevention,N,lower,8,6,-2,2,7,1,95,1.645,0.319,0.575,2.55,2.68,0.0,1.7,0,5,15.7,6.40,-12.80,-3.20,
+ED-1,IT1112,Instant cold pack,patient_care,N,lower,30,12,-18,6,7,1,95,1.645,0.648,0.848,5.19,3.95,0.0,0.2,0,29,44.7,0.70,-12.60,-3.15,
+3E-ICU,IT1145,"Sterile drape, 18 x 26 in",procedure,N,lower,20,10,-10,10,1,3,95,1.645,0.473,0.720,1.89,2.37,0.0,0.0,0,16,33.9,1.25,-12.50,-3.13,
+3E-ICU,IT1080,"Exam gloves, nitrile, small",infection_prevention,N,lower,6,4,-2,2,2,1,95,1.645,0.429,0.669,1.29,1.91,0.0,1.0,0,4,9.3,6.20,-12.40,-3.10,
+ED-1,IT1080,"Exam gloves, nitrile, small",infection_prevention,N,lower,8,6,-2,2,2,1,95,1.645,0.648,0.874,1.95,2.49,0.0,0.4,0,8,12.3,6.20,-12.40,-3.10,
+ED-1,IT1085,Procedure mask with ear loops,infection_prevention,N,lower,6,4,-2,2,1,1,95,1.645,0.637,0.782,1.27,1.82,0.0,0.7,0,5,7.8,5.80,-11.60,-2.90,
+ED-1,IT1034,"Silk tape, 1 in",wound_care,N,lower,24,6,-18,6,2,2,95,1.645,0.626,0.865,2.51,2.84,0.0,2.2,0,18,28.7,0.62,-11.16,-2.79,
+3E-ICU,IT1071,"Butterfly collection set, 23G",specimen_collection,N,lower,20,10,-10,10,1,1,95,1.645,0.857,0.984,1.71,2.29,0.0,0.0,0,16,18.7,1.05,-10.50,-2.63,
+4W-MS,IT1043,Staple remover kit,wound_care,N,lower,10,5,-5,5,3,2,95,1.645,0.429,0.617,2.14,2.27,0.0,1.9,0,8,18.7,2.10,-10.50,-2.63,
+3E-ICU,IT1094,"Sterile gloves, size 7.5",infection_prevention,N,lower,20,10,-10,10,2,1,95,1.645,1.099,1.136,3.30,3.24,0.0,0.0,0,19,17.3,0.92,-9.20,-2.30,
+4W-MS,IT1094,"Sterile gloves, size 7.5",infection_prevention,N,lower,20,10,-10,10,2,1,95,1.645,1.560,1.845,4.68,5.26,0.0,4.8,0,17,10.9,0.92,-9.20,-2.30,
+ED-1,IT1094,"Sterile gloves, size 7.5",infection_prevention,N,lower,20,10,-10,10,2,1,95,1.645,0.648,0.982,1.95,2.80,0.0,0.0,0,20,30.8,0.92,-9.20,-2.30,
+3E-ICU,IT1050,"Rigid suction tip, tonsil style",respiratory,Y,lower,20,10,-10,10,2,2,99,2.326,0.978,1.174,3.91,5.46,0.0,0.5,0,16,16.4,0.90,-9.00,-2.25,
+3E-ICU,IT1070,Blood collection needle holder,specimen_collection,N,lower,70,20,-50,10,1,1,95,1.645,4.253,2.965,8.51,6.90,0.0,0.3,0,60,14.1,0.18,-9.00,-2.25,
+ED-1,IT1011,Needleless connector,iv_therapy,N,lower,30,20,-10,10,1,1,95,1.645,5.879,3.486,11.76,8.11,0.0,4.7,0,16,2.7,0.88,-8.80,-2.20,
+ED-1,IT1119,"Straight catheter, 14 Fr",urology,N,lower,20,10,-10,10,1,2,95,1.645,0.440,0.703,1.32,2.00,0.0,0.0,0,16,36.4,0.85,-8.50,-2.13,
+4W-MS,IT1047,"Oxygen tubing, 7 ft",respiratory,N,lower,20,10,-10,10,2,2,95,1.645,0.912,1.092,3.65,3.59,0.0,0.2,0,20,21.9,0.82,-8.20,-2.05,
+4W-MS,IT1129,Thermometer probe cover,monitoring,N,lower,10,8,-2,2,2,2,95,1.645,0.901,1.155,3.60,3.80,0.3,2.9,1,6,6.7,4.10,-8.20,-2.05,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1047,"Oxygen tubing, 7 ft",respiratory,N,lower,20,10,-10,10,2,2,95,1.645,0.791,0.995,3.16,3.27,0.0,0.0,0,17,21.5,0.82,-8.20,-2.05,
+ED-1,IT1150,"Cast padding, 4 in",procedure,N,lower,12,6,-6,6,2,3,95,1.645,0.505,0.705,2.53,2.59,0.0,1.4,0,9,17.8,1.15,-6.90,-1.73,
+3E-ICU,IT1088,"Face shield, full length",infection_prevention,N,lower,12,6,-6,6,2,1,95,1.645,0.945,0.982,2.84,2.80,0.0,3.1,0,9,9.5,1.10,-6.60,-1.65,
+ED-1,IT1088,"Face shield, full length",infection_prevention,N,lower,12,6,-6,6,1,1,95,1.645,1.363,1.346,2.73,3.13,0.0,4.3,0,10,7.3,1.10,-6.60,-1.65,
+4W-MS,IT1097,"Adult brief, medium",patient_care,N,lower,16,8,-8,8,2,1,95,1.645,1.033,1.069,3.10,3.05,0.0,0.4,0,14,13.6,0.78,-6.24,-1.56,
+4W-MS,IT1086,"N95 respirator, medium",infection_prevention,Y,lower,15,10,-5,5,2,1,99,2.326,1.396,1.246,4.19,5.02,0.0,0.4,0,12,8.6,1.20,-6.00,-1.50,
+4W-MS,IT1087,"N95 respirator, large",infection_prevention,Y,lower,10,5,-5,5,2,1,99,2.326,0.374,0.571,1.12,2.30,0.0,0.0,0,9,24.1,1.20,-6.00,-1.50,
+3E-ICU,IT1104,Male urinal,patient_care,N,lower,15,10,-5,5,2,1,95,1.645,0.703,1.027,2.11,2.93,0.0,0.0,0,13,18.5,1.15,-5.75,-1.44,
+4W-MS,IT1104,Male urinal,patient_care,N,lower,10,5,-5,5,1,1,95,1.645,0.967,1.100,1.93,2.56,0.0,2.4,0,8,8.3,1.15,-5.75,-1.44,
+4W-MS,IT1100,Disposable washcloth,patient_care,N,lower,30,20,-10,10,1,1,95,1.645,5.022,3.736,10.04,8.69,0.0,3.0,0,12,2.4,0.45,-4.50,-1.13,
+3E-ICU,IT1041,"Non-adherent pad, 3 x 4 in",wound_care,N,lower,30,10,-20,10,2,2,95,1.645,0.846,0.954,3.38,3.14,0.0,0.0,0,23,27.2,0.21,-4.20,-1.05,
+4W-MS,IT1075,Biohazard specimen bag,specimen_collection,N,lower,70,20,-50,10,1,1,95,1.645,4.780,3.428,9.56,7.97,0.0,1.6,0,53,11.1,0.08,-4.00,-1.00,
+4W-MS,IT1038,Skin barrier wipe,wound_care,N,lower,20,10,-10,10,1,2,95,1.645,0.912,1.151,2.74,3.28,0.0,0.0,0,14,15.3,0.38,-3.80,-0.95,
+4W-MS,IT1096,"Underpad, 23 x 36 in",patient_care,N,lower,20,10,-10,10,1,1,95,1.645,1.967,1.906,3.93,4.43,0.0,1.2,0,12,6.1,0.36,-3.60,-0.90,
+ED-1,IT1012,"Tourniquet, single use",iv_therapy,N,lower,50,20,-30,10,1,1,95,1.645,3.747,2.870,7.49,6.68,0.0,0.1,0,48,12.8,0.12,-3.60,-0.90,
+3E-ICU,IT1025,"Gauze sponge, 4 x 4 in, sterile",wound_care,N,lower,30,20,-10,10,1,2,95,1.645,2.923,2.262,8.77,6.44,0.0,0.2,0,20,6.8,0.31,-3.10,-0.78,
+ED-1,IT1067,"Blood collection tube, 2.7 mL, light blue top",specimen_collection,N,lower,20,10,-10,10,1,1,95,1.645,1.418,1.564,2.84,3.64,0.0,0.1,0,16,11.3,0.31,-3.10,-0.78,
+4W-MS,IT1068,"Blood collection tube, 5 mL, gold top",specimen_collection,N,lower,20,10,-10,10,1,1,95,1.645,2.319,1.855,4.64,4.32,0.0,2.0,0,16,6.9,0.27,-2.70,-0.68,
+3E-ICU,IT1091,"Shoe covers, pair",infection_prevention,N,lower,20,10,-10,10,7,1,95,1.645,0.187,0.445,1.49,2.07,0.0,0.0,0,20,107.1,0.25,-2.50,-0.63,
+ED-1,IT1091,"Shoe covers, pair",infection_prevention,N,lower,20,10,-10,10,3,1,95,1.645,0.582,0.776,2.33,2.55,0.0,0.0,0,17,29.2,0.25,-2.50,-0.63,
+4W-MS,IT1070,Blood collection needle holder,specimen_collection,N,lower,30,20,-10,10,1,1,95,1.645,3.813,2.944,7.63,6.85,0.0,0.1,0,19,5.0,0.18,-1.80,-0.45,
+3E-ICU,IT1018,"Syringe, 3 mL",iv_therapy,N,lower,20,10,-10,10,1,1,95,1.645,1.879,1.590,3.76,3.70,0.0,0.3,0,16,8.5,0.14,-1.40,-0.35,
+ED-1,IT1018,"Syringe, 3 mL",iv_therapy,N,lower,20,10,-10,10,1,1,95,1.645,2.462,2.172,4.92,5.05,0.0,4.9,0,15,6.1,0.14,-1.40,-0.35,
+ED-1,IT1092,Bouffant cap,infection_prevention,N,lower,20,10,-10,10,3,1,95,1.645,0.516,0.794,2.07,2.61,0.0,0.0,0,17,32.9,0.06,-0.60,-0.15,
+3E-ICU,IT1013,Alcohol prep pad,iv_therapy,N,lower,40,20,-20,20,1,1,95,1.645,3.824,2.739,7.65,6.37,0.0,0.1,0,33,8.6,0.02,-0.40,-0.10,
+ED-1,IT1013,Alcohol prep pad,iv_therapy,N,lower,40,20,-20,20,1,1,95,1.645,4.857,3.203,9.71,7.45,0.0,1.2,0,26,5.4,0.02,-0.40,-0.10,
+3E-ICU,IT1143,Thoracentesis kit,procedure,N,remove from par,5,0,-5,5,7,3,95,1.645,0.000,0.000,0.00,0.00,0.0,0.0,0,5,,49.90,-249.50,-62.38,dead stock: no issue in 133 days
+ED-1,IT1148,"Skin stapler, 35 wide",procedure,N,remove from par,12,0,-12,6,3,3,95,1.645,0.000,0.000,0.00,0.00,0.0,0.0,0,11,,11.90,-142.80,-35.70,dead stock: no issue in 125 days
+3E-ICU,IT1137,Pressure monitoring tubing set,monitoring,N,remove from par,10,0,-10,10,7,2,95,1.645,0.000,0.000,0.00,0.00,0.0,0.0,0,9,,12.30,-123.00,-30.75,dead stock: no issue in 125 days
+3E-ICU,IT1029,"Foam dressing, 6 x 6 in",wound_care,N,remove from par,10,0,-10,10,7,2,95,1.645,0.000,0.000,0.00,0.00,0.0,0.0,0,9,,8.40,-84.00,-21.00,dead stock: no issue in 131 days
+4W-MS,IT1039,"Calcium alginate dressing, 4 x 4 in",wound_care,N,remove from par,10,0,-10,10,7,2,95,1.645,0.000,0.000,0.00,0.00,0.0,0.0,0,9,,6.80,-68.00,-17.00,dead stock: no issue in 128 days
+4W-MS,IT1031,"Hydrocolloid dressing, 4 x 4 in",wound_care,N,remove from par,10,0,-10,10,2,2,95,1.645,0.000,0.000,0.00,0.00,0.0,0.0,0,10,,3.10,-31.00,-7.75,dead stock: no issue in 122 days
+4W-MS,IT1118,Urine leg bag,urology,N,remove from par,5,0,-5,5,7,2,95,1.645,0.000,0.000,0.00,0.00,0.0,0.0,0,5,,2.10,-10.50,-2.63,dead stock: no issue in the data
+3E-ICU,IT1036,"Elastic bandage, 6 in",wound_care,N,return to stores,0,0,0,10,1,2,95,1.645,0.000,0.000,0.00,0.00,0.0,0.0,0,10,,1.70,0.00,0.00,dead stock: no issue in the data
+3E-ICU,IT1001,IV start kit,iv_therapy,N,keep,10,10,0,5,2,1,95,1.645,1.231,1.257,3.69,3.58,0.2,0.2,1,5,4.1,2.85,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1002,"IV catheter, 18G",iv_therapy,Y,keep,10,10,0,10,2,1,99,2.326,0.813,1.074,2.44,4.33,0.0,0.0,0,9,11.1,1.92,0.00,0.00,
+3E-ICU,IT1003,"IV catheter, 20G",iv_therapy,Y,keep,20,20,0,10,1,1,99,2.326,3.000,1.989,6.00,6.54,0.0,0.0,0,9,3.0,1.88,0.00,0.00,
+3E-ICU,IT1004,"IV catheter, 22G",iv_therapy,N,keep,10,10,0,10,1,1,95,1.645,0.714,0.934,1.43,2.17,0.0,0.0,0,9,12.6,1.88,0.00,0.00,
+3E-ICU,IT1006,"Extension set, 7 in",iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,3.187,2.385,6.37,5.55,0.0,0.0,0,16,5.0,1.10,0.00,0.00,
+3E-ICU,IT1007,"Small-bore extension set, 4 in",iv_therapy,N,keep,10,10,0,10,1,1,95,1.645,0.703,0.823,1.41,1.91,0.0,0.0,0,10,14.2,1.34,0.00,0.00,
+3E-ICU,IT1009,Secondary IV administration set,iv_therapy,N,keep,12,12,0,12,2,1,95,1.645,0.341,0.636,1.02,1.81,0.0,0.0,0,11,32.3,2.15,0.00,0.00,
+3E-ICU,IT1010,"Saline flush syringe, 10 mL",iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,4.033,2.888,8.07,6.72,0.2,0.2,0,13,3.2,0.42,0.00,0.00,
+3E-ICU,IT1011,Needleless connector,iv_therapy,N,keep,10,10,0,10,1,1,95,1.645,1.626,1.396,3.25,3.25,0.0,0.0,0,7,4.3,0.88,0.00,0.00,
+3E-ICU,IT1012,"Tourniquet, single use",iv_therapy,N,keep,10,10,0,10,1,1,95,1.645,1.593,1.505,3.19,3.50,0.1,0.1,0,9,5.6,0.12,0.00,0.00,
+3E-ICU,IT1014,"Chlorhexidine applicator, 3 mL",iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,3.022,2.071,6.04,4.82,0.0,0.0,0,14,4.6,1.15,0.00,0.00,
+3E-ICU,IT1017,Blood administration set,iv_therapy,Y,keep,6,6,0,6,3,1,99,2.326,0.231,0.473,0.92,2.20,0.0,0.0,0,6,26.0,4.25,0.00,0.00,
+3E-ICU,IT1019,"Syringe, 10 mL",iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,2.934,2.284,5.87,5.31,0.0,0.0,1,18,6.1,0.19,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1020,"Syringe, 60 mL",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,0.330,0.518,0.99,1.47,0.0,0.0,0,9,27.3,0.78,0.00,0.00,
+3E-ICU,IT1021,"Hypodermic needle, 18G",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,0.890,1.233,2.67,3.51,0.0,0.0,0,6,6.7,0.09,0.00,0.00,
+3E-ICU,IT1022,"Hypodermic needle, 25G",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,1.132,1.360,3.40,3.87,0.3,0.3,0,9,8.0,0.09,0.00,0.00,
+3E-ICU,IT1023,"Sharps container, 1 qt",iv_therapy,N,keep,12,12,0,12,2,1,95,1.645,0.341,0.654,1.02,1.86,0.0,0.0,0,11,32.3,3.20,0.00,0.00,
+3E-ICU,IT1024,"Sharps container, 2 gal",iv_therapy,N,keep,6,6,0,6,7,1,95,1.645,0.044,0.206,0.35,0.96,0.0,0.0,0,6,136.5,7.90,0.00,0.00,
+3E-ICU,IT1026,"Gauze roll, 4 in",wound_care,N,keep,12,12,0,12,2,2,95,1.645,0.868,1.024,3.47,3.37,0.0,0.0,0,10,11.5,0.66,0.00,0.00,
+3E-ICU,IT1027,"Abdominal pad, 8 x 10 in",wound_care,N,keep,10,10,0,5,1,2,95,1.645,0.879,1.052,2.64,3.00,0.0,0.0,0,1,1.1,0.58,0.00,0.00,
+3E-ICU,IT1028,"Foam dressing, 4 x 4 in",wound_care,N,keep,10,10,0,10,1,2,95,1.645,0.637,0.782,1.91,2.23,0.0,0.0,0,8,12.6,4.95,0.00,0.00,
+3E-ICU,IT1032,"Transparent film dressing, 4 x 4-3/4 in",wound_care,N,keep,20,20,0,10,1,2,95,1.645,1.923,1.727,5.77,4.92,0.0,0.0,0,14,7.3,0.72,0.00,0.00,
+3E-ICU,IT1033,"Paper tape, 1 in",wound_care,N,keep,12,12,0,6,2,2,95,1.645,0.780,0.879,3.12,2.89,0.0,0.0,1,12,15.4,0.48,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1034,"Silk tape, 1 in",wound_care,N,keep,12,12,0,6,2,2,95,1.645,0.769,1.126,3.08,3.70,0.0,0.0,0,12,15.6,0.62,0.00,0.00,
+3E-ICU,IT1038,Skin barrier wipe,wound_care,N,keep,10,10,0,10,2,2,95,1.645,0.890,0.960,3.56,3.16,0.0,0.0,0,8,9.0,0.38,0.00,0.00,
+3E-ICU,IT1044,"Nasal cannula, adult",respiratory,N,keep,20,20,0,10,1,2,95,1.645,2.780,2.299,8.34,6.55,0.2,0.2,1,10,3.6,0.95,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1045,"Simple oxygen mask, adult",respiratory,N,keep,10,10,0,10,2,2,95,1.645,0.549,0.820,2.20,2.70,0.0,0.0,0,5,9.1,1.40,0.00,0.00,
+3E-ICU,IT1046,"Non-rebreather mask, adult",respiratory,Y,keep,10,10,0,10,1,2,99,2.326,0.681,0.930,2.04,3.75,0.0,0.0,0,4,5.9,1.85,0.00,0.00,
+3E-ICU,IT1047,"Oxygen tubing, 7 ft",respiratory,N,keep,10,10,0,10,1,2,95,1.645,1.044,1.163,3.13,3.31,0.0,0.0,1,3,2.9,0.82,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1048,"Nebulizer kit, adult",respiratory,N,keep,10,10,0,10,2,2,95,1.645,0.824,1.028,3.30,3.38,0.1,0.1,1,7,8.5,1.60,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1049,"Suction canister, 1200 mL",respiratory,Y,keep,10,10,0,10,2,2,99,2.326,0.484,0.673,1.93,3.13,0.0,0.0,0,7,14.5,2.30,0.00,0.00,
+3E-ICU,IT1051,"Suction catheter, 14 Fr",respiratory,N,keep,10,10,0,10,2,2,95,1.645,0.286,0.563,1.14,1.85,0.0,0.0,0,7,24.5,0.75,0.00,0.00,
+3E-ICU,IT1052,"Closed suction catheter, 14 Fr",respiratory,N,keep,10,10,0,5,2,2,95,1.645,0.802,0.934,3.21,3.07,0.0,0.0,1,4,5.0,8.75,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1055,"Bag-valve mask, adult",respiratory,Y,keep,6,6,0,6,7,2,99,2.326,0.033,0.233,0.30,1.63,0.0,0.0,0,6,182.0,18.50,0.00,0.00,
+3E-ICU,IT1057,"Endotracheal tube, 7.0 mm",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.022,0.147,0.20,1.03,0.0,0.0,0,8,364.0,3.85,0.00,0.00,
+3E-ICU,IT1058,"Endotracheal tube, 7.5 mm",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.341,0.582,3.07,4.06,0.0,0.0,0,2,5.9,3.85,0.00,0.00,
+3E-ICU,IT1059,"Endotracheal tube, 8.0 mm",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.022,0.147,0.20,1.03,0.0,0.0,0,10,455.0,3.85,0.00,0.00,
+3E-ICU,IT1060,"Oral airway set, assorted",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.033,0.180,0.30,1.25,0.0,0.0,0,10,303.3,4.40,0.00,0.00,
+3E-ICU,IT1061,"Nasopharyngeal airway, 28 Fr",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.044,0.206,0.40,1.44,0.0,0.0,0,10,227.5,2.60,0.00,0.00,
+3E-ICU,IT1062,"End-tidal CO2 detector, adult",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.044,0.206,0.40,1.44,0.0,0.0,0,10,227.5,12.80,0.00,0.00,
+3E-ICU,IT1063,Heat and moisture exchange filter,respiratory,N,keep,10,10,0,5,1,2,95,1.645,1.121,1.413,3.36,4.03,0.3,0.3,1,8,7.1,2.70,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1064,Capnography sampling line,respiratory,N,keep,10,10,0,5,2,2,95,1.645,0.692,0.985,2.77,3.24,0.0,0.0,0,6,8.7,6.90,0.00,0.00,
+3E-ICU,IT1066,"Blood collection tube, 4 mL, lavender top",specimen_collection,N,keep,20,20,0,10,1,1,95,1.645,3.176,2.402,6.35,5.59,0.0,0.0,0,15,4.7,0.24,0.00,0.00,
+3E-ICU,IT1067,"Blood collection tube, 2.7 mL, light blue top",specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,0.703,0.972,2.11,2.77,0.0,0.0,0,9,12.8,0.31,0.00,0.00,
+3E-ICU,IT1068,"Blood collection tube, 5 mL, gold top",specimen_collection,N,keep,20,20,0,10,1,1,95,1.645,3.912,2.897,7.82,6.74,0.1,0.1,2,14,3.6,0.27,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1069,"Blood collection tube, 4 mL, green top",specimen_collection,N,keep,10,10,0,10,1,1,95,1.645,0.857,1.101,1.71,2.56,0.0,0.0,0,10,11.7,0.29,0.00,0.00,
+3E-ICU,IT1072,"Urine specimen cup, sterile",specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,0.462,0.720,1.38,2.05,0.0,0.0,0,10,21.7,0.35,0.00,0.00,
+3E-ICU,IT1074,"Viral transport media, 3 mL tube",specimen_collection,N,keep,25,25,0,25,7,1,95,1.645,0.110,0.314,0.88,1.46,0.0,0.0,2,17,154.7,6.40,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor; par 25 exceeds use over the 60-day shelf life (6.6); expect expiry, consider a smaller pack"
+3E-ICU,IT1076,"Sterile swab, rayon tip",specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,0.385,0.663,1.15,1.89,0.0,0.0,0,8,20.8,0.22,0.00,0.00,
+3E-ICU,IT1079,Arterial blood gas kit,specimen_collection,Y,keep,5,5,0,5,2,1,99,2.326,0.429,0.635,1.29,2.56,0.0,0.0,0,5,11.7,3.75,0.00,0.00,
+3E-ICU,IT1083,"Exam gloves, nitrile, extra large",infection_prevention,N,keep,2,2,0,2,2,1,95,1.645,0.165,0.402,0.49,1.14,1.5,1.5,2,1,6.1,6.40,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1084,"Isolation gown, universal",infection_prevention,N,keep,10,10,0,10,1,1,95,1.645,1.714,1.463,3.43,3.40,0.1,0.1,1,8,4.7,0.68,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1086,"N95 respirator, medium",infection_prevention,Y,keep,10,10,0,5,1,1,99,2.326,0.835,1.098,1.67,3.61,0.0,0.0,0,10,12.0,1.20,0.00,0.00,
+3E-ICU,IT1087,"N95 respirator, large",infection_prevention,Y,keep,10,10,0,5,7,1,99,2.326,0.451,0.749,3.60,4.93,0.1,0.1,0,9,20.0,1.20,0.00,0.00,
+3E-ICU,IT1089,"Hand sanitizer, 16 oz",infection_prevention,N,keep,6,6,0,6,2,1,95,1.645,0.286,0.563,0.86,1.61,0.0,0.0,0,5,17.5,5.25,0.00,0.00,
+3E-ICU,IT1090,"Disinfectant wipes, canister",infection_prevention,N,keep,12,12,0,12,1,1,95,1.645,1.989,1.670,3.98,3.88,0.0,0.0,0,7,3.5,7.95,0.00,0.00,
+3E-ICU,IT1092,Bouffant cap,infection_prevention,N,keep,10,10,0,10,7,1,95,1.645,0.209,0.460,1.67,2.14,0.0,0.0,0,8,38.3,0.06,0.00,0.00,
+3E-ICU,IT1093,"Sterile gloves, size 7.0",infection_prevention,N,keep,10,10,0,10,2,1,95,1.645,0.593,0.869,1.78,2.48,0.0,0.0,0,8,13.5,0.92,0.00,0.00,
+3E-ICU,IT1095,"Sterile gloves, size 8.0",infection_prevention,N,keep,10,10,0,10,3,1,95,1.645,0.330,0.597,1.32,1.96,0.0,0.0,0,7,21.2,0.92,0.00,0.00,
+3E-ICU,IT1096,"Underpad, 23 x 36 in",patient_care,N,keep,20,20,0,10,1,1,95,1.645,3.033,2.263,6.07,5.26,0.0,0.0,0,15,4.9,0.36,0.00,0.00,
+3E-ICU,IT1097,"Adult brief, medium",patient_care,N,keep,8,8,0,8,2,1,95,1.645,0.725,0.790,2.18,2.25,0.0,0.0,0,5,6.9,0.78,0.00,0.00,
+3E-ICU,IT1098,"Adult brief, large",patient_care,N,keep,12,12,0,12,1,1,95,1.645,2.099,1.446,4.20,3.36,0.0,0.0,0,7,3.3,0.84,0.00,0.00,
+3E-ICU,IT1100,Disposable washcloth,patient_care,N,keep,20,20,0,10,1,1,95,1.645,4.615,2.984,9.23,6.94,0.5,0.5,2,6,1.3,0.45,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1102,Emesis bag,patient_care,N,keep,10,10,0,10,1,1,95,1.645,0.978,1.011,1.96,2.35,0.0,0.0,0,7,7.2,0.20,0.00,0.00,
+3E-ICU,IT1103,"Bedpan, standard",patient_care,N,keep,5,5,0,5,2,1,95,1.645,0.099,0.396,0.30,1.13,0.0,0.0,0,5,50.6,1.95,0.00,0.00,
+3E-ICU,IT1111,"Barrier cream, 4 oz",patient_care,N,keep,6,6,0,6,1,1,95,1.645,0.495,0.861,0.99,2.00,0.0,0.0,0,6,12.1,3.25,0.00,0.00,
+3E-ICU,IT1115,"Indwelling catheter, 14 Fr",urology,N,keep,12,12,0,12,3,2,95,1.645,0.044,0.206,0.22,0.76,0.0,0.0,0,11,250.2,3.40,0.00,0.00,
+3E-ICU,IT1116,"Indwelling catheter, 18 Fr",urology,N,keep,12,12,0,12,7,2,95,1.645,0.066,0.250,0.59,1.23,0.0,0.0,0,11,166.8,3.40,0.00,0.00,
+3E-ICU,IT1117,"Urine drainage bag, 2000 mL",urology,N,keep,10,10,0,5,2,2,95,1.645,0.747,0.984,2.99,3.24,0.0,0.0,0,6,8.0,2.60,0.00,0.00,
+3E-ICU,IT1119,"Straight catheter, 14 Fr",urology,N,keep,10,10,0,10,2,2,95,1.645,0.264,0.534,1.05,1.76,0.0,0.0,0,8,30.3,0.85,0.00,0.00,
+3E-ICU,IT1123,"Sterile water for irrigation, 1000 mL",urology,N,keep,6,6,0,6,3,2,95,1.645,0.055,0.229,0.27,0.84,0.0,0.0,0,6,109.2,2.15,0.00,0.00,
+3E-ICU,IT1125,"Pulse oximeter sensor, adult, single patient",monitoring,N,keep,6,6,0,6,1,2,95,1.645,0.626,0.877,1.88,2.50,0.3,0.3,2,2,3.2,7.80,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1127,"Blood pressure cuff, adult, single patient",monitoring,N,keep,5,5,0,5,2,2,95,1.645,0.275,0.449,1.10,1.48,0.0,0.0,0,3,10.9,3.90,0.00,0.00,
+3E-ICU,IT1129,Thermometer probe cover,monitoring,N,keep,6,6,0,2,1,2,95,1.645,0.824,0.938,2.47,2.67,1.5,1.5,4,3,3.6,4.10,0.00,0.00,"ran out 4 times in the window; demand while out is not recorded, so this suggestion is a floor"
+3E-ICU,IT1131,"Defibrillator pads, adult",monitoring,Y,keep,5,5,0,5,7,2,99,2.326,0.044,0.206,0.40,1.44,0.0,0.0,0,3,68.2,38.00,0.00,0.00,
+3E-ICU,IT1135,ECG recording paper,monitoring,N,keep,10,10,0,10,3,2,95,1.645,0.088,0.321,0.44,1.18,0.0,0.0,0,9,102.4,2.95,0.00,0.00,
+3E-ICU,IT1136,Arterial line transducer kit,monitoring,Y,keep,10,10,0,10,7,2,99,2.326,0.099,0.335,0.89,2.34,0.0,0.0,0,7,70.8,26.50,0.00,0.00,
+3E-ICU,IT1139,"Central line kit, triple lumen",procedure,Y,keep,10,10,0,5,2,3,99,2.326,0.538,0.750,2.69,3.90,0.0,0.0,0,8,14.9,64.00,0.00,0.00,
+3E-ICU,IT1140,"Lumbar puncture tray, adult",procedure,N,keep,5,5,0,5,7,3,95,1.645,0.077,0.268,0.77,1.39,0.0,0.0,0,4,52.0,42.75,0.00,0.00,
+3E-ICU,IT1141,Chest tube insertion tray,procedure,Y,keep,5,5,0,5,7,3,99,2.326,0.088,0.285,0.88,2.09,0.0,0.0,0,4,45.5,58.20,0.00,0.00,
+3E-ICU,IT1142,Paracentesis kit,procedure,N,keep,5,5,0,5,7,3,95,1.645,0.033,0.180,0.33,0.93,0.0,0.0,0,5,151.7,47.30,0.00,0.00,
+3E-ICU,IT1146,"Safety scalpel, no. 10",procedure,N,keep,10,10,0,10,3,3,95,1.645,0.429,0.599,2.57,2.41,0.0,0.0,0,6,14.0,1.65,0.00,0.00,
+3E-ICU,IT1151,"Nasogastric sump tube, 16 Fr",procedure,N,keep,10,10,0,10,7,3,95,1.645,0.077,0.268,0.77,1.39,0.0,0.0,0,9,117.0,3.30,0.00,0.00,
+3E-ICU,IT1152,Enteral feeding pump set,procedure,N,keep,10,10,0,10,1,3,95,1.645,0.363,0.606,1.45,1.99,0.0,0.0,0,9,24.8,7.40,0.00,0.00,
+4W-MS,IT1003,"IV catheter, 20G",iv_therapy,Y,keep,20,20,0,10,1,1,99,2.326,2.813,2.476,5.63,8.15,0.0,0.0,0,13,4.6,1.88,0.00,0.00,
+4W-MS,IT1004,"IV catheter, 22G",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,1.264,1.373,3.79,3.91,0.5,0.5,2,0,0.0,1.88,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1005,"IV catheter, 24G",iv_therapy,N,keep,10,10,0,10,7,1,95,1.645,0.516,0.721,4.13,3.35,0.2,0.2,0,5,9.7,1.95,0.00,0.00,
+4W-MS,IT1009,Secondary IV administration set,iv_therapy,N,keep,12,12,0,12,2,1,95,1.645,0.374,0.644,1.12,1.83,0.0,0.0,0,11,29.4,2.15,0.00,0.00,
+4W-MS,IT1011,Needleless connector,iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,3.088,2.249,6.18,5.23,0.0,0.0,1,15,4.9,0.88,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1012,"Tourniquet, single use",iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,4.604,2.875,9.21,6.69,0.4,0.4,2,10,2.2,0.12,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1013,Alcohol prep pad,iv_therapy,N,keep,20,20,0,20,1,1,95,1.645,2.473,1.809,4.95,4.21,0.0,0.0,0,10,4.0,0.02,0.00,0.00,
+4W-MS,IT1014,"Chlorhexidine applicator, 3 mL",iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,4.286,3.188,8.57,7.42,0.6,0.6,2,5,1.2,1.15,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1015,"Arm board, adult",iv_therapy,N,keep,6,6,0,6,3,1,95,1.645,0.341,0.600,1.36,1.98,0.0,0.0,0,6,17.6,1.75,0.00,0.00,
+4W-MS,IT1017,Blood administration set,iv_therapy,Y,keep,6,6,0,6,2,1,99,2.326,0.132,0.400,0.40,1.61,0.0,0.0,0,5,37.9,4.25,0.00,0.00,
+4W-MS,IT1018,"Syringe, 3 mL",iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,2.901,2.276,5.80,5.29,0.0,0.0,0,17,5.9,0.14,0.00,0.00,
+4W-MS,IT1019,"Syringe, 10 mL",iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,3.297,2.204,6.59,5.13,0.0,0.0,0,15,4.5,0.19,0.00,0.00,
+4W-MS,IT1020,"Syringe, 60 mL",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,0.747,0.902,2.24,2.57,0.0,0.0,0,7,9.4,0.78,0.00,0.00,
+4W-MS,IT1021,"Hypodermic needle, 18G",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,0.780,0.892,2.34,2.54,0.0,0.0,0,6,7.7,0.09,0.00,0.00,
+4W-MS,IT1022,"Hypodermic needle, 25G",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,1.143,1.198,3.43,3.41,0.1,0.1,1,8,7.0,0.09,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1023,"Sharps container, 1 qt",iv_therapy,N,keep,12,12,0,12,7,1,95,1.645,0.560,0.792,4.48,3.68,0.0,0.0,0,11,19.6,3.20,0.00,0.00,
+4W-MS,IT1024,"Sharps container, 2 gal",iv_therapy,N,keep,6,6,0,6,7,1,95,1.645,0.022,0.147,0.18,0.69,0.0,0.0,0,6,273.0,7.90,0.00,0.00,
+4W-MS,IT1025,"Gauze sponge, 4 x 4 in, sterile",wound_care,N,keep,20,20,0,10,1,2,95,1.645,3.879,2.658,11.64,7.57,3.5,3.5,8,8,2.1,0.31,0.00,0.00,"ran out 8 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1026,"Gauze roll, 4 in",wound_care,N,keep,12,12,0,12,2,2,95,1.645,0.791,1.070,3.16,3.52,0.0,0.0,0,7,8.8,0.66,0.00,0.00,
+4W-MS,IT1027,"Abdominal pad, 8 x 10 in",wound_care,N,keep,10,10,0,5,2,2,95,1.645,0.604,0.815,2.42,2.68,0.0,0.0,0,8,13.2,0.58,0.00,0.00,
+4W-MS,IT1028,"Foam dressing, 4 x 4 in",wound_care,N,keep,10,10,0,10,1,2,95,1.645,0.549,0.749,1.65,2.13,0.0,0.0,0,9,16.4,4.95,0.00,0.00,
+4W-MS,IT1029,"Foam dressing, 6 x 6 in",wound_care,N,keep,10,10,0,10,7,2,95,1.645,0.275,0.518,2.47,2.56,0.0,0.0,0,9,32.8,8.40,0.00,0.00,
+4W-MS,IT1030,Sacral foam dressing,wound_care,N,keep,10,10,0,10,2,2,95,1.645,1.297,1.329,5.19,4.37,3.5,3.5,3,6,4.6,11.25,0.00,0.00,"ran out 3 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1032,"Transparent film dressing, 4 x 4-3/4 in",wound_care,N,keep,30,30,0,10,1,2,95,1.645,4.714,2.892,14.14,8.24,0.1,0.1,0,11,2.3,0.72,0.00,0.00,
+4W-MS,IT1033,"Paper tape, 1 in",wound_care,N,keep,12,12,0,6,2,2,95,1.645,0.747,1.071,2.99,3.52,0.0,0.0,0,10,13.4,0.48,0.00,0.00,
+4W-MS,IT1034,"Silk tape, 1 in",wound_care,N,keep,6,6,0,6,2,2,95,1.645,0.549,0.778,2.20,2.56,0.7,0.7,0,5,9.1,0.62,0.00,0.00,
+4W-MS,IT1035,"Elastic bandage, 4 in",wound_care,N,keep,10,10,0,10,7,2,95,1.645,0.363,0.641,3.26,3.17,0.0,0.0,1,7,19.3,1.35,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1041,"Non-adherent pad, 3 x 4 in",wound_care,N,keep,10,10,0,10,2,2,95,1.645,0.527,0.750,2.11,2.47,0.0,0.0,0,8,15.2,0.21,0.00,0.00,
+4W-MS,IT1042,Suture removal kit,wound_care,N,keep,10,10,0,10,7,2,95,1.645,0.352,0.603,3.16,2.98,0.0,0.0,0,8,22.8,1.95,0.00,0.00,
+4W-MS,IT1044,"Nasal cannula, adult",respiratory,N,keep,40,40,0,10,1,2,95,1.645,6.220,4.688,18.66,13.35,0.4,0.4,1,19,3.1,0.95,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1045,"Simple oxygen mask, adult",respiratory,N,keep,10,10,0,10,2,2,95,1.645,0.681,0.999,2.73,3.29,0.0,0.0,0,9,13.2,1.40,0.00,0.00,
+4W-MS,IT1046,"Non-rebreather mask, adult",respiratory,Y,keep,20,20,0,10,2,2,99,2.326,1.429,1.431,5.71,6.66,0.0,0.0,0,17,11.9,1.85,0.00,0.00,
+4W-MS,IT1048,"Nebulizer kit, adult",respiratory,N,keep,10,10,0,10,1,2,95,1.645,1.484,1.353,4.45,3.85,0.9,0.9,3,2,1.3,1.60,0.00,0.00,"ran out 3 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1050,"Rigid suction tip, tonsil style",respiratory,Y,keep,20,20,0,10,2,2,99,2.326,1.604,1.794,6.42,8.35,0.0,0.0,0,15,9.3,0.90,0.00,0.00,
+4W-MS,IT1051,"Suction catheter, 14 Fr",respiratory,N,keep,10,10,0,10,1,2,95,1.645,0.736,0.987,2.21,2.81,0.0,0.0,0,8,10.9,0.75,0.00,0.00,
+4W-MS,IT1054,Incentive spirometer,respiratory,N,keep,12,12,0,12,2,2,95,1.645,0.813,0.906,3.25,2.98,0.0,0.0,0,9,11.1,4.10,0.00,0.00,
+4W-MS,IT1055,"Bag-valve mask, adult",respiratory,Y,keep,6,6,0,6,7,2,99,2.326,0.055,0.229,0.49,1.60,0.0,0.0,0,6,109.2,18.50,0.00,0.00,
+4W-MS,IT1066,"Blood collection tube, 4 mL, lavender top",specimen_collection,N,keep,30,30,0,10,1,1,95,1.645,6.044,3.672,12.09,8.54,0.0,0.0,1,24,4.0,0.24,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1067,"Blood collection tube, 2.7 mL, light blue top",specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,1.077,1.147,3.23,3.27,0.0,0.0,0,10,9.3,0.31,0.00,0.00,
+4W-MS,IT1071,"Butterfly collection set, 23G",specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,0.462,0.620,1.38,1.77,0.0,0.0,0,9,19.5,1.05,0.00,0.00,
+4W-MS,IT1072,"Urine specimen cup, sterile",specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,0.692,0.865,2.08,2.47,0.0,0.0,0,7,10.1,0.35,0.00,0.00,
+4W-MS,IT1073,Urine culture transport kit,specimen_collection,N,keep,10,10,0,10,7,1,95,1.645,0.231,0.473,1.85,2.20,0.0,0.0,0,9,39.0,1.45,0.00,0.00,
+4W-MS,IT1076,"Sterile swab, rayon tip",specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,0.462,0.720,1.38,2.05,0.0,0.0,0,7,15.2,0.22,0.00,0.00,
+4W-MS,IT1077,Stool specimen container,specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,0.209,0.483,0.63,1.38,0.0,0.0,0,8,38.3,0.60,0.00,0.00,
+4W-MS,IT1080,"Exam gloves, nitrile, small",infection_prevention,N,keep,6,6,0,2,2,1,95,1.645,0.659,0.806,1.98,2.30,0.2,0.2,0,6,9.1,6.20,0.00,0.00,
+4W-MS,IT1085,Procedure mask with ear loops,infection_prevention,N,keep,6,6,0,2,1,1,95,1.645,1.143,1.270,2.29,2.95,1.9,1.9,4,2,1.8,5.80,0.00,0.00,"ran out 4 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1088,"Face shield, full length",infection_prevention,N,keep,6,6,0,6,1,1,95,1.645,1.000,1.085,2.00,2.52,0.5,0.5,0,4,4.0,1.10,0.00,0.00,
+4W-MS,IT1089,"Hand sanitizer, 16 oz",infection_prevention,N,keep,6,6,0,6,2,1,95,1.645,0.604,0.880,1.81,2.51,0.3,0.3,1,3,5.0,5.25,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1090,"Disinfectant wipes, canister",infection_prevention,N,keep,24,24,0,12,1,1,95,1.645,3.901,2.667,7.80,6.20,0.0,0.0,0,15,3.8,7.95,0.00,0.00,
+4W-MS,IT1093,"Sterile gloves, size 7.0",infection_prevention,N,keep,10,10,0,10,2,1,95,1.645,0.615,0.928,1.85,2.64,0.0,0.0,0,8,13.0,0.92,0.00,0.00,
+4W-MS,IT1098,"Adult brief, large",patient_care,N,keep,24,24,0,12,1,1,95,1.645,3.571,2.625,7.14,6.11,0.0,0.0,0,21,5.9,0.84,0.00,0.00,
+4W-MS,IT1099,"Adult brief, extra large",patient_care,N,keep,10,10,0,10,3,1,95,1.645,0.363,0.659,1.45,2.17,0.0,0.0,0,8,22.1,0.92,0.00,0.00,
+4W-MS,IT1101,"Bath wipe pack, 8 count",patient_care,N,keep,20,20,0,10,1,1,95,1.645,2.879,2.190,5.76,5.09,0.0,0.0,0,13,4.5,1.65,0.00,0.00,
+4W-MS,IT1102,Emesis bag,patient_care,N,keep,10,10,0,10,2,1,95,1.645,0.385,0.610,1.15,1.74,0.0,0.0,0,10,26.0,0.20,0.00,0.00,
+4W-MS,IT1103,"Bedpan, standard",patient_care,N,keep,5,5,0,5,2,1,95,1.645,0.231,0.496,0.69,1.41,0.0,0.0,0,4,17.3,1.95,0.00,0.00,
+4W-MS,IT1105,Denture cup,patient_care,N,keep,10,10,0,10,3,1,95,1.645,0.297,0.587,1.19,1.93,0.0,0.0,0,8,27.0,0.40,0.00,0.00,
+4W-MS,IT1106,Patient belongings bag,patient_care,N,keep,10,10,0,10,2,1,95,1.645,0.747,0.984,2.24,2.80,0.0,0.0,0,5,6.7,0.30,0.00,0.00,
+4W-MS,IT1107,Disposable pillow,patient_care,N,keep,12,12,0,12,1,1,95,1.645,0.571,0.777,1.14,1.81,0.0,0.0,0,11,19.2,3.60,0.00,0.00,
+4W-MS,IT1108,"Non-skid socks, large",patient_care,N,keep,12,12,0,12,2,1,95,1.645,1.462,1.294,4.38,3.69,0.0,0.0,0,5,3.4,0.95,0.00,0.00,
+4W-MS,IT1109,"Non-skid socks, extra large",patient_care,N,keep,12,12,0,12,7,1,95,1.645,0.352,0.621,2.81,2.89,0.0,0.0,0,9,25.6,0.98,0.00,0.00,
+4W-MS,IT1112,Instant cold pack,patient_care,N,keep,12,12,0,6,7,1,95,1.645,0.462,0.720,3.69,3.35,0.0,0.0,0,12,26.0,0.70,0.00,0.00,
+4W-MS,IT1113,Instant heat pack,patient_care,N,keep,6,6,0,6,7,1,95,1.645,0.033,0.180,0.26,0.84,0.0,0.0,0,6,182.0,0.74,0.00,0.00,
+4W-MS,IT1115,"Indwelling catheter, 14 Fr",urology,N,keep,12,12,0,12,3,2,95,1.645,0.571,0.762,2.86,2.80,0.0,0.0,0,10,17.5,3.40,0.00,0.00,
+4W-MS,IT1116,"Indwelling catheter, 18 Fr",urology,N,keep,12,12,0,12,7,2,95,1.645,0.132,0.340,1.19,1.68,0.0,0.0,0,11,83.4,3.40,0.00,0.00,
+4W-MS,IT1117,"Urine drainage bag, 2000 mL",urology,N,keep,10,10,0,5,2,2,95,1.645,0.923,0.991,3.69,3.26,0.1,0.1,0,6,6.5,2.60,0.00,0.00,
+4W-MS,IT1120,"External catheter, male, medium",urology,N,keep,10,10,0,10,3,2,95,1.645,0.363,0.548,1.81,2.02,0.0,0.0,0,8,22.1,2.25,0.00,0.00,
+4W-MS,IT1121,Catheter securement device,urology,N,keep,10,10,0,5,1,2,95,1.645,1.055,1.149,3.16,3.27,0.0,0.0,1,7,6.6,3.10,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1122,Irrigation tray with piston syringe,urology,N,keep,5,5,0,5,3,2,95,1.645,0.308,0.552,1.54,2.03,0.3,0.3,0,3,9.8,2.40,0.00,0.00,
+4W-MS,IT1127,"Blood pressure cuff, adult, single patient",monitoring,N,keep,10,10,0,5,1,2,95,1.645,0.989,1.038,2.97,2.96,0.0,0.0,0,6,6.1,3.90,0.00,0.00,
+4W-MS,IT1130,Telemetry pouch,monitoring,N,keep,10,10,0,10,1,2,95,1.645,0.923,1.057,2.77,3.01,0.0,0.0,2,8,8.7,0.35,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+4W-MS,IT1131,"Defibrillator pads, adult",monitoring,Y,keep,5,5,0,5,7,2,99,2.326,0.121,0.390,1.09,2.72,0.0,0.0,0,5,41.4,38.00,0.00,0.00,
+4W-MS,IT1151,"Nasogastric sump tube, 16 Fr",procedure,N,keep,10,10,0,10,3,3,95,1.645,0.505,0.751,3.03,3.03,0.0,0.0,0,5,9.9,3.30,0.00,0.00,
+4W-MS,IT1152,Enteral feeding pump set,procedure,N,keep,20,20,0,10,2,3,95,1.645,1.484,1.649,7.42,6.06,0.0,0.0,0,13,8.8,7.40,0.00,0.00,
+ED-1,IT1003,"IV catheter, 20G",iv_therapy,Y,keep,20,20,0,10,1,1,99,2.326,2.670,2.055,5.34,6.76,0.0,0.0,0,16,6.0,1.88,0.00,0.00,
+ED-1,IT1005,"IV catheter, 24G",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,0.374,0.571,1.12,1.63,0.0,0.0,0,8,21.4,1.95,0.00,0.00,
+ED-1,IT1007,"Small-bore extension set, 4 in",iv_therapy,N,keep,10,10,0,10,1,1,95,1.645,0.791,0.913,1.58,2.12,0.0,0.0,0,8,10.1,1.34,0.00,0.00,
+ED-1,IT1008,Primary IV administration set,iv_therapy,N,keep,12,12,0,12,1,1,95,1.645,2.253,1.793,4.51,4.17,0.2,0.2,2,4,1.8,3.40,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1014,"Chlorhexidine applicator, 3 mL",iv_therapy,N,keep,30,30,0,10,1,1,95,1.645,5.659,4.107,11.32,9.55,0.1,0.1,1,22,3.9,1.15,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1015,"Arm board, adult",iv_therapy,N,keep,6,6,0,6,7,1,95,1.645,0.165,0.454,1.32,2.11,0.0,0.0,0,4,24.3,1.75,0.00,0.00,
+ED-1,IT1017,Blood administration set,iv_therapy,Y,keep,12,12,0,6,7,1,99,2.326,0.374,0.571,2.99,3.75,0.0,0.0,0,10,26.8,4.25,0.00,0.00,
+ED-1,IT1019,"Syringe, 10 mL",iv_therapy,N,keep,20,20,0,10,1,1,95,1.645,4.077,2.663,8.15,6.20,0.1,0.1,2,15,3.7,0.19,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1021,"Hypodermic needle, 18G",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,0.978,1.105,2.93,3.15,0.0,0.0,0,10,10.2,0.09,0.00,0.00,
+ED-1,IT1022,"Hypodermic needle, 25G",iv_therapy,N,keep,10,10,0,10,2,1,95,1.645,1.033,1.090,3.10,3.10,0.0,0.0,0,6,5.8,0.09,0.00,0.00,
+ED-1,IT1023,"Sharps container, 1 qt",iv_therapy,N,keep,12,12,0,12,7,1,95,1.645,0.495,0.766,3.96,3.56,0.0,0.0,0,12,24.3,3.20,0.00,0.00,
+ED-1,IT1033,"Paper tape, 1 in",wound_care,N,keep,12,12,0,6,1,2,95,1.645,1.813,1.825,5.44,5.20,1.9,1.9,2,11,6.1,0.48,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1035,"Elastic bandage, 4 in",wound_care,N,keep,10,10,0,10,2,2,95,1.645,0.604,0.815,2.42,2.68,0.0,0.0,0,9,14.9,1.35,0.00,0.00,
+ED-1,IT1037,"Wound cleanser, 8 oz",wound_care,N,keep,6,6,0,6,3,2,95,1.645,0.198,0.427,0.99,1.57,0.0,0.0,0,5,25.3,4.60,0.00,0.00,
+ED-1,IT1040,"Adhesive skin closure strip, 1/4 in",wound_care,N,keep,10,10,0,10,3,2,95,1.645,0.165,0.402,0.82,1.48,0.0,0.0,0,8,48.5,0.55,0.00,0.00,
+ED-1,IT1042,Suture removal kit,wound_care,N,keep,10,10,0,10,7,2,95,1.645,0.374,0.709,3.36,3.50,0.1,0.1,0,7,18.7,1.95,0.00,0.00,
+ED-1,IT1044,"Nasal cannula, adult",respiratory,N,keep,20,20,0,10,1,2,95,1.645,3.033,2.100,9.10,5.98,0.1,0.1,2,7,2.3,0.95,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1046,"Non-rebreather mask, adult",respiratory,Y,keep,10,10,0,10,1,2,99,2.326,0.703,1.090,2.11,4.39,0.0,0.0,0,10,14.2,1.85,0.00,0.00,
+ED-1,IT1048,"Nebulizer kit, adult",respiratory,N,keep,10,10,0,10,2,2,95,1.645,0.714,0.886,2.86,2.91,0.0,0.0,0,8,11.2,1.60,0.00,0.00,
+ED-1,IT1049,"Suction canister, 1200 mL",respiratory,Y,keep,20,20,0,10,2,2,99,2.326,1.297,1.252,5.19,5.82,0.0,0.0,0,18,13.9,2.30,0.00,0.00,
+ED-1,IT1050,"Rigid suction tip, tonsil style",respiratory,Y,keep,10,10,0,10,1,2,99,2.326,1.077,1.258,3.23,5.07,0.1,0.1,1,6,5.6,0.90,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1055,"Bag-valve mask, adult",respiratory,Y,keep,6,6,0,6,7,2,99,2.326,0.033,0.180,0.30,1.25,0.0,0.0,0,6,182.0,18.50,0.00,0.00,
+ED-1,IT1056,"Bag-valve mask, pediatric",respiratory,Y,keep,6,6,0,6,7,2,99,2.326,0.066,0.250,0.59,1.74,0.0,0.0,0,6,91.0,19.75,0.00,0.00,
+ED-1,IT1057,"Endotracheal tube, 7.0 mm",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.132,0.371,1.19,2.59,0.0,0.0,0,10,75.8,3.85,0.00,0.00,
+ED-1,IT1058,"Endotracheal tube, 7.5 mm",respiratory,Y,keep,20,20,0,10,7,2,99,2.326,0.516,0.886,4.65,6.19,0.0,0.0,0,19,36.8,3.85,0.00,0.00,
+ED-1,IT1059,"Endotracheal tube, 8.0 mm",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.121,0.360,1.09,2.51,0.0,0.0,0,8,66.2,3.85,0.00,0.00,
+ED-1,IT1060,"Oral airway set, assorted",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.011,0.105,0.10,0.73,0.0,0.0,0,10,910.0,4.40,0.00,0.00,
+ED-1,IT1061,"Nasopharyngeal airway, 28 Fr",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.066,0.250,0.59,1.74,0.0,0.0,0,8,121.3,2.60,0.00,0.00,
+ED-1,IT1062,"End-tidal CO2 detector, adult",respiratory,Y,keep,10,10,0,10,7,2,99,2.326,0.110,0.314,0.99,2.19,0.0,0.0,0,9,81.9,12.80,0.00,0.00,
+ED-1,IT1066,"Blood collection tube, 4 mL, lavender top",specimen_collection,N,keep,20,20,0,10,1,1,95,1.645,2.736,2.333,5.47,5.43,0.0,0.0,1,12,4.4,0.24,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1068,"Blood collection tube, 5 mL, gold top",specimen_collection,N,keep,20,20,0,10,1,1,95,1.645,3.747,2.589,7.49,6.02,0.0,0.0,0,7,1.9,0.27,0.00,0.00,
+ED-1,IT1069,"Blood collection tube, 4 mL, green top",specimen_collection,N,keep,10,10,0,10,1,1,95,1.645,0.747,0.973,1.49,2.26,0.0,0.0,0,8,10.7,0.29,0.00,0.00,
+ED-1,IT1070,Blood collection needle holder,specimen_collection,N,keep,20,20,0,10,1,1,95,1.645,2.473,2.282,4.95,5.31,0.0,0.0,0,15,6.1,0.18,0.00,0.00,
+ED-1,IT1071,"Butterfly collection set, 23G",specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,0.835,0.946,2.51,2.69,0.0,0.0,0,8,9.6,1.05,0.00,0.00,
+ED-1,IT1072,"Urine specimen cup, sterile",specimen_collection,N,keep,10,10,0,10,1,1,95,1.645,0.890,0.994,1.78,2.31,0.0,0.0,0,8,9.0,0.35,0.00,0.00,
+ED-1,IT1073,Urine culture transport kit,specimen_collection,N,keep,10,10,0,10,2,1,95,1.645,0.308,0.531,0.92,1.51,0.0,0.0,0,10,32.5,1.45,0.00,0.00,
+ED-1,IT1076,"Sterile swab, rayon tip",specimen_collection,N,keep,10,10,0,10,1,1,95,1.645,0.604,0.728,1.21,1.69,0.0,0.0,0,10,16.5,0.22,0.00,0.00,
+ED-1,IT1077,Stool specimen container,specimen_collection,N,keep,10,10,0,10,3,1,95,1.645,0.560,0.718,2.24,2.36,0.0,0.0,0,6,10.7,0.60,0.00,0.00,
+ED-1,IT1078,Rapid antigen test swab kit,specimen_collection,N,keep,5,5,0,5,2,1,95,1.645,0.253,0.550,0.76,1.57,0.0,0.0,0,4,15.8,9.50,0.00,0.00,
+ED-1,IT1079,Arterial blood gas kit,specimen_collection,Y,keep,10,10,0,5,2,1,99,2.326,0.857,1.160,2.57,4.67,0.0,0.0,0,8,9.3,3.75,0.00,0.00,
+ED-1,IT1082,"Exam gloves, nitrile, large",infection_prevention,N,keep,10,10,0,2,1,1,95,1.645,2.714,1.797,5.43,4.18,3.6,3.6,8,3,1.1,6.20,0.00,0.00,"ran out 8 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1083,"Exam gloves, nitrile, extra large",infection_prevention,N,keep,8,8,0,2,7,1,95,1.645,0.549,0.703,4.40,3.27,3.5,3.5,1,8,14.6,6.40,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1084,"Isolation gown, universal",infection_prevention,N,keep,20,20,0,10,1,1,95,1.645,2.912,2.254,5.82,5.24,0.0,0.0,0,16,5.5,0.68,0.00,0.00,
+ED-1,IT1086,"N95 respirator, medium",infection_prevention,Y,keep,10,10,0,5,2,1,99,2.326,0.956,1.105,2.87,4.45,0.0,0.0,0,10,10.5,1.20,0.00,0.00,
+ED-1,IT1087,"N95 respirator, large",infection_prevention,Y,keep,5,5,0,5,2,1,99,2.326,0.275,0.559,0.82,2.25,0.0,0.0,0,5,18.2,1.20,0.00,0.00,
+ED-1,IT1089,"Hand sanitizer, 16 oz",infection_prevention,N,keep,12,12,0,6,1,1,95,1.645,1.648,1.754,3.30,4.08,0.0,0.0,1,11,6.7,5.25,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1090,"Disinfectant wipes, canister",infection_prevention,N,keep,12,12,0,12,1,1,95,1.645,2.396,1.738,4.79,4.04,0.2,0.2,2,8,3.3,7.95,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1095,"Sterile gloves, size 8.0",infection_prevention,N,keep,10,10,0,10,3,1,95,1.645,0.209,0.506,0.84,1.66,0.0,0.0,0,10,47.9,0.92,0.00,0.00,
+ED-1,IT1096,"Underpad, 23 x 36 in",patient_care,N,keep,20,20,0,10,1,1,95,1.645,3.286,2.544,6.57,5.92,0.0,0.0,0,14,4.3,0.36,0.00,0.00,
+ED-1,IT1102,Emesis bag,patient_care,N,keep,10,10,0,10,2,1,95,1.645,0.385,0.610,1.15,1.74,0.0,0.0,0,10,26.0,0.20,0.00,0.00,
+ED-1,IT1106,Patient belongings bag,patient_care,N,keep,10,10,0,10,1,1,95,1.645,0.780,0.929,1.56,2.16,0.0,0.0,0,6,7.7,0.30,0.00,0.00,
+ED-1,IT1107,Disposable pillow,patient_care,N,keep,12,12,0,12,2,1,95,1.645,0.813,0.930,2.44,2.65,0.0,0.0,0,10,12.3,3.60,0.00,0.00,
+ED-1,IT1108,"Non-skid socks, large",patient_care,N,keep,12,12,0,12,2,1,95,1.645,1.791,1.502,5.37,4.28,0.5,0.5,1,6,3.3,0.95,0.00,0.00,"ran out once in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1122,Irrigation tray with piston syringe,urology,N,keep,15,15,0,5,7,2,95,1.645,0.780,1.143,7.02,5.64,1.0,1.0,0,12,15.4,2.40,0.00,0.00,
+ED-1,IT1126,"Pulse oximeter sensor, pediatric",monitoring,N,keep,6,6,0,6,7,2,95,1.645,0.011,0.105,0.10,0.52,0.0,0.0,0,6,546.0,8.20,0.00,0.00,
+ED-1,IT1128,"Blood pressure cuff, large adult",monitoring,N,keep,5,5,0,5,3,2,95,1.645,0.374,0.661,1.87,2.43,1.7,1.7,3,5,13.4,4.20,0.00,0.00,"ran out 3 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1131,"Defibrillator pads, adult",monitoring,Y,keep,5,5,0,5,7,2,99,2.326,0.088,0.384,0.79,2.68,0.0,0.0,0,5,56.9,38.00,0.00,0.00,
+ED-1,IT1132,"Defibrillator pads, pediatric",monitoring,Y,keep,5,5,0,5,7,2,99,2.326,0.099,0.300,0.89,2.09,0.0,0.0,0,5,50.6,41.50,0.00,0.00,
+ED-1,IT1133,"Glucose test strips, vial of 50",monitoring,N,keep,6,6,0,2,2,2,95,1.645,0.484,0.765,1.93,2.52,0.4,0.4,2,5,10.3,18.40,0.00,0.00,"ran out 2 times in the window; demand while out is not recorded, so this suggestion is a floor"
+ED-1,IT1135,ECG recording paper,monitoring,N,keep,10,10,0,10,3,2,95,1.645,0.308,0.552,1.54,2.03,0.0,0.0,0,10,32.5,2.95,0.00,0.00,
+ED-1,IT1138,Laceration tray,procedure,N,keep,20,20,0,10,2,3,95,1.645,1.154,1.349,5.77,4.96,0.0,0.0,0,13,11.3,12.60,0.00,0.00,
+ED-1,IT1139,"Central line kit, triple lumen",procedure,Y,keep,5,5,0,5,2,3,99,2.326,0.209,0.435,1.04,2.26,0.0,0.0,0,5,23.9,64.00,0.00,0.00,
+ED-1,IT1140,"Lumbar puncture tray, adult",procedure,N,keep,5,5,0,5,7,3,95,1.645,0.044,0.206,0.44,1.07,0.0,0.0,0,5,113.7,42.75,0.00,0.00,
+ED-1,IT1141,Chest tube insertion tray,procedure,Y,keep,5,5,0,5,7,3,99,2.326,0.077,0.268,0.77,1.97,0.0,0.0,0,5,65.0,58.20,0.00,0.00,
+ED-1,IT1144,Incision and drainage kit,procedure,N,keep,20,20,0,10,7,3,95,1.645,0.593,0.869,5.93,4.52,0.0,0.0,0,10,16.9,9.85,0.00,0.00,
+ED-1,IT1145,"Sterile drape, 18 x 26 in",procedure,N,keep,20,20,0,10,2,3,95,1.645,1.462,1.336,7.31,4.91,0.0,0.0,0,14,9.6,1.25,0.00,0.00,
+ED-1,IT1146,"Safety scalpel, no. 10",procedure,N,keep,10,10,0,10,2,3,95,1.645,0.495,0.736,2.47,2.71,0.0,0.0,0,7,14.2,1.65,0.00,0.00,
+ED-1,IT1149,"Splint roll, 4 in x 15 ft",procedure,N,keep,8,8,0,4,2,3,95,1.645,0.363,0.659,1.81,2.42,0.0,0.0,0,8,22.1,21.50,0.00,0.00,
+ED-1,IT1151,"Nasogastric sump tube, 16 Fr",procedure,N,keep,10,10,0,10,3,3,95,1.645,0.538,0.847,3.23,3.41,0.1,0.1,0,6,11.1,3.30,0.00,0.00,

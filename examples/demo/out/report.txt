@@ -1,0 +1,171 @@
+supply-par 0.1.0 report: Example hospital supply par policy
+as of 2026-06-30; demand window 2026-04-01 to 2026-06-30 (91 days)
+All data is synthetic. Modeled on common periodic-review inventory methods; not clinical guidance and not a purchasing system.
+
+FEED
+  62,252 transaction rows, 62,227 applied to the ledger; 37 findings (25 error, 12 warning)
+  152 items, 3 locations, 343 location-items (341 on par)
+
+HEADLINE
+  Inventory on hand $13,588.20; par value $17,188.85 now, $13,501.04 suggested
+  Par changes: 4 raise, 1 add to par, 93 lower, 7 remove from par, 11 review, 226 keep; net -$3,663.01 (-$915.75 a year in holding cost at 25%)
+  Stockouts: 377 events on 86 location-items (190 in the window, 43 on critical items)
+  Expired waste $440.50 (71 units); expired on shelf $7.00; expiring within 30 days $108.80
+  Dead stock $686.40 on 8 location-items; above suggested par $1,920.68 on 78
+
+WHAT CHANGED
+  - ED-1 Blood culture bottle set, aerobic and anaerobic (critical) ran out 40 times in 26 weeks, 30 of them on a Saturday or Sunday, and on 22 of the 26 weekends. Its par of 8 gives a 12.3% chance of running out per review cycle; a par of 12 brings that to 0.6% against a 99% service target.
+  - 3E-ICU Viral transport media, 3 mL tube wasted 66 units in 3 expired lots ($422.40). One pack of 25 lasts about 227 days at 0.11 a day against a 60-day shelf life, so the pack size, not the par, is the problem.
+  - 8 location-items have had no issue in 90 days and hold $686.40; 78 more hold $1,920.68 above their suggested par.
+
+METHOD
+  suggested par = mean x (R + L) + z x sd x sqrt(R + L), rounded up to the pack
+  critical: 99% cycle service level, z = 2.326
+  standard: 95% cycle service level, z = 1.645
+
+RAISE OR ADD
+  Location item  Description                         Par  Suggest  Mean/d  Risk now  After  Par value
+  -------------  ----------------------------------  ---  -------  ------  --------  -----  ---------
+  ED-1 IT1114    Indwelling catheter tray, 16 Fr      10       20    1.57     13.2%     0%   +$145.00
+  ED-1 IT1065    Blood culture bottle set, aerobic     8       12    2.26     12.3%   0.6%    +$45.60
+  ED-1 IT1129    Thermometer probe cover               8       10    1.19        9%   1.5%     +$8.20
+  ED-1 IT1025    Gauze sponge, 4 x 4 in, sterile      30       40    6.50      5.5%   0.1%     +$3.10
+  4W-MS IT1078   Rapid antigen test swab kit           0        5    0.06      100%     0%    +$47.50
+
+LOWER OR REMOVE
+  Location item  Description                         Par  Suggest  Mean/d  Risk now  After  Par value
+  -------------  ----------------------------------  ---  -------  ------  --------  -----  ---------
+  3E-ICU IT1016  Infusion pump tubing set             50       15    3.47        0%   0.9%   -$336.00
+  3E-ICU IT1114  Indwelling catheter tray, 16 Fr      30       10    0.70        0%     0%   -$290.00
+  4W-MS IT1142   Paracentesis kit                     10        5    0.08        0%     0%   -$236.50
+  4W-MS IT1133   Glucose test strips, vial of 50      16        4    0.49        0%   3.1%   -$220.80
+  3E-ICU IT1082  Exam gloves, nitrile, large          50       18    4.62        0%   2.5%   -$198.40
+  4W-MS IT1114   Indwelling catheter tray, 16 Fr      30       20    1.61        0%     0%   -$145.00
+  3E-ICU IT1134  Safety lancet                        14        4    0.49        0%   4.1%    -$96.00
+  4W-MS IT1016   Infusion pump tubing set             25       15    3.88        0%   3.5%    -$96.00
+  ED-1 IT1124    ECG electrode, adult                 90       30    5.44        0%     1%    -$78.00
+  3E-ICU IT1085  Procedure mask with ear loops        16        6    1.25        0%   3.8%    -$58.00
+  ED-1 IT1081    Exam gloves, nitrile, medium         30       22    6.21      0.1%   4.4%    -$49.60
+  3E-ICU IT1101  Bath wipe pack, 8 count              50       20    4.76        0%     3%    -$49.50
+  3E-ICU IT1110  Oral care kit, 24 hour               15        5    0.54        0%   0.5%    -$48.00
+  ED-1 IT1125    Pulse oximeter sensor, adult, sing   12        6    0.63        0%   1.6%    -$46.80
+  3E-ICU IT1121  Catheter securement device           25       10    0.85        0%     0%    -$46.50
+  3E-ICU IT1053  Oxygen humidifier bottle             20        5    0.19        0%   1.2%    -$44.25
+  ED-1 IT1006    Extension set, 7 in                  70       30    6.01        0%   0.1%    -$44.00
+  ED-1 IT1032    Transparent film dressing, 4 x 4-3   90       30    5.59        0%   2.1%    -$43.20
+  3E-ICU IT1128  Blood pressure cuff, large adult     15        5    0.21        0%     0%    -$42.00
+  3E-ICU IT1008  Primary IV administration set        24       12    1.48        0%     0%    -$40.80
+  4W-MS IT1008   Primary IV administration set        24       12    2.55        0%   0.9%    -$40.80
+  4W-MS IT1084   Isolation gown, universal            90       30    6.21        0%   0.2%    -$40.80
+  3E-ICU IT1133  Glucose test strips, vial of 50      10        8    0.83      0.2%   2.1%    -$36.80
+  ED-1 IT1064    Capnography sampling line            15       10    1.32        0%   1.9%    -$34.50
+  4W-MS IT1065   Blood culture bottle set, aerobic    14       11    1.47        0%   0.4%    -$34.20
+  ... 75 more in the CSV
+
+MOST STOCKOUTS
+  Location item  Description                         Events  Weekend  Hours  Par  Suggest
+  -------------  ----------------------------------  ------  -------  -----  ---  -------
+  ED-1 IT1065    Blood culture bottle set, aerobic       40       30  544.4    8       12
+  ED-1 IT1114    Indwelling catheter tray, 16 Fr         22        7  574.1   10       20
+  ED-1 IT1129    Thermometer probe cover                 17        5  389.2    8       10
+  4W-MS IT1025   Gauze sponge, 4 x 4 in, sterile         15        5    222   20       20
+  ED-1 IT1010    Saline flush syringe, 10 mL             15        7  201.8   10       10
+  ED-1 IT1075    Biohazard specimen bag                  15        6  145.7   10       10
+  ED-1 IT1104    Male urinal                             15        3  238.5    5        5
+  ED-1 IT1025    Gauze sponge, 4 x 4 in, sterile         14        3  157.1   30       40
+  ED-1 IT1082    Exam gloves, nitrile, large             14        8  188.8   10       10
+  4W-MS IT1030   Sacral foam dressing                     9        2  168.9   10       10
+
+LOTS EXPIRED OR EXPIRING
+  Location item  Lot      Expiry      Qty    Value     State
+  -------------  -------  ----------  ---  -------  --------
+  3E-ICU IT1079  L387084  2026-06-22    1    $3.75   expired
+  3E-ICU IT1111  L385543  2026-06-23    1    $3.25   expired
+  3E-ICU IT1074  L867271  2026-06-30   17  $108.80  expiring
+
+DEAD STOCK
+  Location item  Description                         On hand    Value  Last issue
+  -------------  ----------------------------------  -------  -------  ----------
+  3E-ICU IT1143  Thoracentesis kit                         5  $249.50  2026-02-17
+  ED-1 IT1148    Skin stapler, 35 wide                    11  $130.90  2026-02-25
+  3E-ICU IT1137  Pressure monitoring tubing set            9  $110.70  2026-02-25
+  3E-ICU IT1029  Foam dressing, 6 x 6 in                   9   $75.60  2026-02-19
+  4W-MS IT1039   Calcium alginate dressing, 4 x 4 i        9   $61.20  2026-02-22
+  4W-MS IT1031   Hydrocolloid dressing, 4 x 4 in          10   $31.00  2026-02-28
+  3E-ICU IT1036  Elastic bandage, 6 in                    10   $17.00       never
+  4W-MS IT1118   Urine leg bag                             5   $10.50       never
+
+BY LOCATION
+  Location  Items  On hand  Par change  Stockouts  Dead  Wasted
+  --------  -----  -------  ----------  ---------  ----  ------
+  3E-ICU      119   $5,438     -$1,924         62  $453    $422
+  4W-MS       114   $3,722     -$1,227        104  $103      $8
+  ED-1        110   $4,429       -$537        211  $131     $10
+
+BY CATEGORY
+  Category              Items  On hand  Par change  Stockouts
+  --------------------  -----  -------  ----------  ---------
+  Infection prevention     45   $1,340       -$504         63
+  IV therapy               64   $1,518       -$654         65
+  Monitoring               30   $2,305       -$761         45
+  Patient care             35     $512       -$179         25
+  Procedure                25   $3,655       -$714          1
+  Respiratory              46   $1,680       -$170         21
+  Specimen collection      38     $649         +$5         72
+  Urology                  20   $1,071       -$385         26
+  Wound care               40     $858       -$324         59
+
+RULES
+  Rule   Severity  Title                                      Count
+  -----  --------  -----------------------------------------  -----
+  PL001  error     Issue or waste takes on-hand below zero        4
+  PL002  error     Item not in the item master                    3
+  PL003  error     Location not in the location list              3
+  PL004  warning   Receipt with no par row                        3
+  PL005  warning   Count far from book                            4
+  PL006  error     Duplicate transaction id                       3
+  PL007  error     Expiry on or before the receipt date           2
+  PL008  error     Timestamp after the as-of date                 3
+  PL009  error     Unreadable or impossible value                 4
+  PL010  error     Unit of measure does not match the item        3
+  PL011  warning   Dated item received without lot or expiry      2
+  PL012  warning   Issue drew on an expired lot                   3
+
+FINDINGS
+  transactions.csv:10803 T010802 PL011 warning lot: IT1028 has a 1095-day shelf life; lot and expiry are needed to track it (received undated)
+  transactions.csv:11155 T011154 PL011 warning lot: IT1076 has a 730-day shelf life; lot and expiry are needed to track it (received undated)
+  transactions.csv:13581 T013580 PL001 error qty: issue of 20 with 17 on hand; row not applied (a missed receipt or a double scan)
+  transactions.csv:13892 T013891 PL004 warning item_id: IT1078 has no par row at 4W-MS (non-par stock)
+  transactions.csv:14251 T014250 PL001 error qty: issue of 12 with 9 on hand; row not applied (a missed receipt or a double scan)
+  transactions.csv:14284 T014283 PL002 error item_id: item IT9001 is not in items.csv
+  transactions.csv:14587 T014586 PL001 error qty: issue of 43 with 40 on hand; row not applied (a missed receipt or a double scan)
+  transactions.csv:15953 T015952 PL001 error qty: issue of 8 with 5 on hand; row not applied (a missed receipt or a double scan)
+  transactions.csv:17620 T017619 PL009 error timestamp: '2026-02-30 09:15' is not a real date and time
+  transactions.csv:21616 T021615 PL003 error location_id: location 5N-SR is not in locations.csv
+  transactions.csv:21928 T021927 PL004 warning item_id: IT1036 has no par row at 3E-ICU (non-par stock)
+  transactions.csv:22722 T022721 PL012 warning lot: FEFO drew on a lot past its expiry date; check the shelf
+  transactions.csv:22971 T022970 PL012 warning lot: FEFO drew on a lot past its expiry date; check the shelf
+  transactions.csv:23971 T023970 PL002 error item_id: item IT9002 is not in items.csv
+  transactions.csv:25238 T025237 PL005 warning qty: count 3 against a book of 11 (-8)
+  transactions.csv:25299 T025298 PL005 warning qty: count 19 against a book of 7 (+12)
+  transactions.csv:25305 T025304 PL005 warning qty: count 5 against a book of 16 (-11)
+  transactions.csv:25458 T025457 PL005 warning qty: count 21 against a book of 9 (+12)
+  transactions.csv:26642 T026641 PL007 error expiry: expiry 2026-02-17 is not after the receipt date
+  transactions.csv:26882 T026881 PL012 warning lot: FEFO drew on a lot past its expiry date; check the shelf
+  transactions.csv:27407 T027406 PL009 error qty: qty 'two' must be a whole number of at least 1
+  transactions.csv:32290 T032289 PL003 error location_id: location 5N-SR is not in locations.csv
+  transactions.csv:33347 T033346 PL010 error uom: CS given; IT1075 is stocked in EA
+  transactions.csv:34791 T034790 PL002 error item_id: item IT9013 is not in items.csv
+  transactions.csv:38038 T038037 PL004 warning item_id: IT1078 has no par row at 4W-MS (non-par stock)
+  transactions.csv:38074 T038073 PL009 error type: type 'transfer' is not one of issue, return, receipt, count, waste
+  transactions.csv:42552 T042551 PL003 error location_id: location 5N-SR is not in locations.csv
+  transactions.csv:42587 T042585 PL006 error txn_id: T042585 appears earlier in the file; this row is ignored
+  transactions.csv:43561 T043559 PL010 error uom: CS given; IT1019 is stocked in EA
+  transactions.csv:45480 T045477 PL006 error txn_id: T045477 appears earlier in the file; this row is ignored
+  transactions.csv:47111 T047107 PL006 error txn_id: T047107 appears earlier in the file; this row is ignored
+  transactions.csv:47287 T047283 PL007 error expiry: expiry 2025-09-14 is not after the receipt date
+  transactions.csv:48165 T048161 PL009 error qty: qty '0' must be a whole number of at least 1
+  transactions.csv:54144 T054140 PL010 error uom: CS given; IT1072 is stocked in EA
+  transactions.csv:62251 T062247 PL008 error timestamp: 2026-07-01 09:30 is after the as-of date 2026-06-30
+  transactions.csv:62252 T062248 PL008 error timestamp: 2026-07-02 09:30 is after the as-of date 2026-06-30
+  transactions.csv:62253 T062249 PL008 error timestamp: 2026-07-03 09:30 is after the as-of date 2026-06-30

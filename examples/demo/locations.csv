@@ -1,0 +1,4 @@
+location_id,name,unit_type
+4W-MS,4W med-surg supply room,med_surg
+3E-ICU,3E ICU supply room,icu
+ED-1,ED main supply room,emergency

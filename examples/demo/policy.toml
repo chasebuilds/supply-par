@@ -1,0 +1,52 @@
+# supply-par policy. Every number here is an ILLUSTRATIVE EXAMPLE for a made-up hospital.
+# Set service levels, lead times, review cadence and holding cost to your own supply chain's
+# figures. These are not published standards, not benchmarks and not clinical guidance.
+
+[policy]
+name = "Example hospital supply par policy"
+# Timestamps after the end of this day are flagged as in the future (PL008), and on-hand,
+# dead stock and expiry are judged at the end of it. Leave it out to use the latest
+# timestamp in the file.
+as_of = "2026-06-30"
+# Demand is measured over this many days ending on the as-of date. 91 days is 13 full weeks,
+# so every weekday counts the same number of times.
+demand_window_days = 91
+# Stock on hand with no issue in this many days is dead stock.
+dead_stock_days = 90
+# Lots that expire within this many days after the as-of date are expiring soon.
+expiry_window_days = 30
+# Annual cost of holding inventory, as a percent of its value (money, space, handling, loss).
+holding_cost_pct = 25
+# A suggested par within this percent of the current par is a keep.
+keep_band_pct = 15
+# Review cadence in days when a par row leaves review_days blank.
+default_review_days = 1
+
+[service_level]
+# Target cycle service level in percent: the chance a review cycle ends without running out.
+# The safety factor z is the standard normal quantile of this value.
+critical = 99
+standard = 95
+
+[lead_time_days]
+# Days from placing a replenishment order to the stock being on the shelf, by item category.
+# default covers any category not listed.
+default = 2
+iv_therapy = 1
+infection_prevention = 1
+patient_care = 1
+specimen_collection = 1
+wound_care = 2
+respiratory = 2
+urology = 2
+monitoring = 2
+procedure = 3
+
+[counts]
+# A physical count is far from book (PL005) when it differs by more than both of these.
+tolerance_units = 3
+tolerance_pct = 20
+
+[rounding]
+# Round a suggested par up to a whole number of packages (pack_qty in the item master).
+to_pack = true

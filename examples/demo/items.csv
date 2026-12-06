@@ -1,0 +1,153 @@
+item_id,description,category,uom,pack_qty,unit_cost,shelf_life_days,critical
+IT1001,IV start kit,iv_therapy,EA,5,2.85,,N
+IT1002,"IV catheter, 18G",iv_therapy,EA,10,1.92,,Y
+IT1003,"IV catheter, 20G",iv_therapy,EA,10,1.88,,Y
+IT1004,"IV catheter, 22G",iv_therapy,EA,10,1.88,,N
+IT1005,"IV catheter, 24G",iv_therapy,EA,10,1.95,,N
+IT1006,"Extension set, 7 in",iv_therapy,EA,10,1.10,,N
+IT1007,"Small-bore extension set, 4 in",iv_therapy,EA,10,1.34,,N
+IT1008,Primary IV administration set,iv_therapy,EA,12,3.40,,N
+IT1009,Secondary IV administration set,iv_therapy,EA,12,2.15,,N
+IT1010,"Saline flush syringe, 10 mL",iv_therapy,EA,10,0.42,730,N
+IT1011,Needleless connector,iv_therapy,EA,10,0.88,,N
+IT1012,"Tourniquet, single use",iv_therapy,EA,10,0.12,,N
+IT1013,Alcohol prep pad,iv_therapy,EA,20,0.02,,N
+IT1014,"Chlorhexidine applicator, 3 mL",iv_therapy,EA,10,1.15,730,N
+IT1015,"Arm board, adult",iv_therapy,EA,6,1.75,,N
+IT1016,Infusion pump tubing set,iv_therapy,EA,5,9.60,,N
+IT1017,Blood administration set,iv_therapy,EA,6,4.25,,Y
+IT1018,"Syringe, 3 mL",iv_therapy,EA,10,0.14,,N
+IT1019,"Syringe, 10 mL",iv_therapy,EA,10,0.19,,N
+IT1020,"Syringe, 60 mL",iv_therapy,EA,10,0.78,,N
+IT1021,"Hypodermic needle, 18G",iv_therapy,EA,10,0.09,,N
+IT1022,"Hypodermic needle, 25G",iv_therapy,EA,10,0.09,,N
+IT1023,"Sharps container, 1 qt",iv_therapy,EA,12,3.20,,N
+IT1024,"Sharps container, 2 gal",iv_therapy,EA,6,7.90,,N
+IT1025,"Gauze sponge, 4 x 4 in, sterile",wound_care,PK,10,0.31,,N
+IT1026,"Gauze roll, 4 in",wound_care,EA,12,0.66,,N
+IT1027,"Abdominal pad, 8 x 10 in",wound_care,EA,5,0.58,,N
+IT1028,"Foam dressing, 4 x 4 in",wound_care,EA,10,4.95,1095,N
+IT1029,"Foam dressing, 6 x 6 in",wound_care,EA,10,8.40,1095,N
+IT1030,Sacral foam dressing,wound_care,EA,10,11.25,1095,N
+IT1031,"Hydrocolloid dressing, 4 x 4 in",wound_care,EA,10,3.10,1095,N
+IT1032,"Transparent film dressing, 4 x 4-3/4 in",wound_care,EA,10,0.72,,N
+IT1033,"Paper tape, 1 in",wound_care,RL,6,0.48,,N
+IT1034,"Silk tape, 1 in",wound_care,RL,6,0.62,,N
+IT1035,"Elastic bandage, 4 in",wound_care,EA,10,1.35,,N
+IT1036,"Elastic bandage, 6 in",wound_care,EA,10,1.70,,N
+IT1037,"Wound cleanser, 8 oz",wound_care,BT,6,4.60,365,N
+IT1038,Skin barrier wipe,wound_care,EA,10,0.38,730,N
+IT1039,"Calcium alginate dressing, 4 x 4 in",wound_care,EA,10,6.80,1095,N
+IT1040,"Adhesive skin closure strip, 1/4 in",wound_care,PK,10,0.55,1095,N
+IT1041,"Non-adherent pad, 3 x 4 in",wound_care,EA,10,0.21,,N
+IT1042,Suture removal kit,wound_care,EA,10,1.95,1095,N
+IT1043,Staple remover kit,wound_care,EA,5,2.10,1095,N
+IT1044,"Nasal cannula, adult",respiratory,EA,10,0.95,,N
+IT1045,"Simple oxygen mask, adult",respiratory,EA,10,1.40,,N
+IT1046,"Non-rebreather mask, adult",respiratory,EA,10,1.85,,Y
+IT1047,"Oxygen tubing, 7 ft",respiratory,EA,10,0.82,,N
+IT1048,"Nebulizer kit, adult",respiratory,EA,10,1.60,,N
+IT1049,"Suction canister, 1200 mL",respiratory,EA,10,2.30,,Y
+IT1050,"Rigid suction tip, tonsil style",respiratory,EA,10,0.90,,Y
+IT1051,"Suction catheter, 14 Fr",respiratory,EA,10,0.75,,N
+IT1052,"Closed suction catheter, 14 Fr",respiratory,EA,5,8.75,,N
+IT1053,Oxygen humidifier bottle,respiratory,EA,5,2.95,730,N
+IT1054,Incentive spirometer,respiratory,EA,12,4.10,,N
+IT1055,"Bag-valve mask, adult",respiratory,EA,6,18.50,,Y
+IT1056,"Bag-valve mask, pediatric",respiratory,EA,6,19.75,,Y
+IT1057,"Endotracheal tube, 7.0 mm",respiratory,EA,10,3.85,1095,Y
+IT1058,"Endotracheal tube, 7.5 mm",respiratory,EA,10,3.85,1095,Y
+IT1059,"Endotracheal tube, 8.0 mm",respiratory,EA,10,3.85,1095,Y
+IT1060,"Oral airway set, assorted",respiratory,EA,10,4.40,,Y
+IT1061,"Nasopharyngeal airway, 28 Fr",respiratory,EA,10,2.60,,Y
+IT1062,"End-tidal CO2 detector, adult",respiratory,EA,10,12.80,730,Y
+IT1063,Heat and moisture exchange filter,respiratory,EA,5,2.70,,N
+IT1064,Capnography sampling line,respiratory,EA,5,6.90,,N
+IT1065,"Blood culture bottle set, aerobic and anaerobic",specimen_collection,EA,1,11.40,365,Y
+IT1066,"Blood collection tube, 4 mL, lavender top",specimen_collection,EA,10,0.24,365,N
+IT1067,"Blood collection tube, 2.7 mL, light blue top",specimen_collection,EA,10,0.31,270,N
+IT1068,"Blood collection tube, 5 mL, gold top",specimen_collection,EA,10,0.27,365,N
+IT1069,"Blood collection tube, 4 mL, green top",specimen_collection,EA,10,0.29,365,N
+IT1070,Blood collection needle holder,specimen_collection,EA,10,0.18,,N
+IT1071,"Butterfly collection set, 23G",specimen_collection,EA,10,1.05,,N
+IT1072,"Urine specimen cup, sterile",specimen_collection,EA,10,0.35,,N
+IT1073,Urine culture transport kit,specimen_collection,EA,10,1.45,365,N
+IT1074,"Viral transport media, 3 mL tube",specimen_collection,EA,25,6.40,60,N
+IT1075,Biohazard specimen bag,specimen_collection,EA,10,0.08,,N
+IT1076,"Sterile swab, rayon tip",specimen_collection,EA,10,0.22,730,N
+IT1077,Stool specimen container,specimen_collection,EA,10,0.60,,N
+IT1078,Rapid antigen test swab kit,specimen_collection,EA,5,9.50,180,N
+IT1079,Arterial blood gas kit,specimen_collection,EA,5,3.75,365,Y
+IT1080,"Exam gloves, nitrile, small",infection_prevention,BX,2,6.20,,N
+IT1081,"Exam gloves, nitrile, medium",infection_prevention,BX,2,6.20,,N
+IT1082,"Exam gloves, nitrile, large",infection_prevention,BX,2,6.20,,N
+IT1083,"Exam gloves, nitrile, extra large",infection_prevention,BX,2,6.40,,N
+IT1084,"Isolation gown, universal",infection_prevention,EA,10,0.68,,N
+IT1085,Procedure mask with ear loops,infection_prevention,BX,2,5.80,,N
+IT1086,"N95 respirator, medium",infection_prevention,EA,5,1.20,,Y
+IT1087,"N95 respirator, large",infection_prevention,EA,5,1.20,,Y
+IT1088,"Face shield, full length",infection_prevention,EA,6,1.10,,N
+IT1089,"Hand sanitizer, 16 oz",infection_prevention,BT,6,5.25,730,N
+IT1090,"Disinfectant wipes, canister",infection_prevention,EA,12,7.95,730,N
+IT1091,"Shoe covers, pair",infection_prevention,PK,10,0.25,,N
+IT1092,Bouffant cap,infection_prevention,PK,10,0.06,,N
+IT1093,"Sterile gloves, size 7.0",infection_prevention,EA,10,0.92,1095,N
+IT1094,"Sterile gloves, size 7.5",infection_prevention,EA,10,0.92,1095,N
+IT1095,"Sterile gloves, size 8.0",infection_prevention,EA,10,0.92,1095,N
+IT1096,"Underpad, 23 x 36 in",patient_care,EA,10,0.36,,N
+IT1097,"Adult brief, medium",patient_care,EA,8,0.78,,N
+IT1098,"Adult brief, large",patient_care,EA,12,0.84,,N
+IT1099,"Adult brief, extra large",patient_care,EA,10,0.92,,N
+IT1100,Disposable washcloth,patient_care,PK,10,0.45,,N
+IT1101,"Bath wipe pack, 8 count",patient_care,PK,10,1.65,730,N
+IT1102,Emesis bag,patient_care,EA,10,0.20,,N
+IT1103,"Bedpan, standard",patient_care,EA,5,1.95,,N
+IT1104,Male urinal,patient_care,EA,5,1.15,,N
+IT1105,Denture cup,patient_care,EA,10,0.40,,N
+IT1106,Patient belongings bag,patient_care,EA,10,0.30,,N
+IT1107,Disposable pillow,patient_care,EA,12,3.60,,N
+IT1108,"Non-skid socks, large",patient_care,PK,12,0.95,,N
+IT1109,"Non-skid socks, extra large",patient_care,PK,12,0.98,,N
+IT1110,"Oral care kit, 24 hour",patient_care,EA,5,4.80,730,N
+IT1111,"Barrier cream, 4 oz",patient_care,BT,6,3.25,730,N
+IT1112,Instant cold pack,patient_care,EA,6,0.70,,N
+IT1113,Instant heat pack,patient_care,EA,6,0.74,,N
+IT1114,"Indwelling catheter tray, 16 Fr",urology,EA,10,14.50,1095,N
+IT1115,"Indwelling catheter, 14 Fr",urology,EA,12,3.40,1095,N
+IT1116,"Indwelling catheter, 18 Fr",urology,EA,12,3.40,1095,N
+IT1117,"Urine drainage bag, 2000 mL",urology,EA,5,2.60,,N
+IT1118,Urine leg bag,urology,EA,5,2.10,,N
+IT1119,"Straight catheter, 14 Fr",urology,EA,10,0.85,1095,N
+IT1120,"External catheter, male, medium",urology,EA,10,2.25,,N
+IT1121,Catheter securement device,urology,EA,5,3.10,,N
+IT1122,Irrigation tray with piston syringe,urology,EA,5,2.40,1095,N
+IT1123,"Sterile water for irrigation, 1000 mL",urology,BT,6,2.15,730,N
+IT1124,"ECG electrode, adult",monitoring,PK,10,1.30,365,N
+IT1125,"Pulse oximeter sensor, adult, single patient",monitoring,EA,6,7.80,,N
+IT1126,"Pulse oximeter sensor, pediatric",monitoring,EA,6,8.20,,N
+IT1127,"Blood pressure cuff, adult, single patient",monitoring,EA,5,3.90,,N
+IT1128,"Blood pressure cuff, large adult",monitoring,EA,5,4.20,,N
+IT1129,Thermometer probe cover,monitoring,BX,2,4.10,,N
+IT1130,Telemetry pouch,monitoring,EA,10,0.35,,N
+IT1131,"Defibrillator pads, adult",monitoring,EA,5,38.00,730,Y
+IT1132,"Defibrillator pads, pediatric",monitoring,EA,5,41.50,730,Y
+IT1133,"Glucose test strips, vial of 50",monitoring,BX,2,18.40,180,N
+IT1134,Safety lancet,monitoring,BX,2,9.60,1095,N
+IT1135,ECG recording paper,monitoring,RL,10,2.95,,N
+IT1136,Arterial line transducer kit,monitoring,EA,10,26.50,365,Y
+IT1137,Pressure monitoring tubing set,monitoring,EA,10,12.30,365,N
+IT1138,Laceration tray,procedure,EA,10,12.60,1095,N
+IT1139,"Central line kit, triple lumen",procedure,EA,5,64.00,730,Y
+IT1140,"Lumbar puncture tray, adult",procedure,EA,5,42.75,730,N
+IT1141,Chest tube insertion tray,procedure,EA,5,58.20,730,Y
+IT1142,Paracentesis kit,procedure,EA,5,47.30,730,N
+IT1143,Thoracentesis kit,procedure,EA,5,49.90,730,N
+IT1144,Incision and drainage kit,procedure,EA,10,9.85,1095,N
+IT1145,"Sterile drape, 18 x 26 in",procedure,EA,10,1.25,1095,N
+IT1146,"Safety scalpel, no. 10",procedure,EA,10,1.65,1095,N
+IT1147,"Safety scalpel, no. 11",procedure,EA,10,1.65,1095,N
+IT1148,"Skin stapler, 35 wide",procedure,EA,6,11.90,1095,N
+IT1149,"Splint roll, 4 in x 15 ft",procedure,RL,4,21.50,,N
+IT1150,"Cast padding, 4 in",procedure,RL,6,1.15,,N
+IT1151,"Nasogastric sump tube, 16 Fr",procedure,EA,10,3.30,1095,N
+IT1152,Enteral feeding pump set,procedure,EA,10,7.40,730,N

@@ -1,0 +1,38 @@
+file,line,ref,rule,severity,field,text
+transactions.csv,10803,T010802,PL011,warning,lot,IT1028 has a 1095-day shelf life; lot and expiry are needed to track it (received undated)
+transactions.csv,11155,T011154,PL011,warning,lot,IT1076 has a 730-day shelf life; lot and expiry are needed to track it (received undated)
+transactions.csv,13581,T013580,PL001,error,qty,issue of 20 with 17 on hand; row not applied (a missed receipt or a double scan)
+transactions.csv,13892,T013891,PL004,warning,item_id,IT1078 has no par row at 4W-MS (non-par stock)
+transactions.csv,14251,T014250,PL001,error,qty,issue of 12 with 9 on hand; row not applied (a missed receipt or a double scan)
+transactions.csv,14284,T014283,PL002,error,item_id,item IT9001 is not in items.csv
+transactions.csv,14587,T014586,PL001,error,qty,issue of 43 with 40 on hand; row not applied (a missed receipt or a double scan)
+transactions.csv,15953,T015952,PL001,error,qty,issue of 8 with 5 on hand; row not applied (a missed receipt or a double scan)
+transactions.csv,17620,T017619,PL009,error,timestamp,'2026-02-30 09:15' is not a real date and time
+transactions.csv,21616,T021615,PL003,error,location_id,location 5N-SR is not in locations.csv
+transactions.csv,21928,T021927,PL004,warning,item_id,IT1036 has no par row at 3E-ICU (non-par stock)
+transactions.csv,22722,T022721,PL012,warning,lot,FEFO drew on a lot past its expiry date; check the shelf
+transactions.csv,22971,T022970,PL012,warning,lot,FEFO drew on a lot past its expiry date; check the shelf
+transactions.csv,23971,T023970,PL002,error,item_id,item IT9002 is not in items.csv
+transactions.csv,25238,T025237,PL005,warning,qty,count 3 against a book of 11 (-8)
+transactions.csv,25299,T025298,PL005,warning,qty,count 19 against a book of 7 (+12)
+transactions.csv,25305,T025304,PL005,warning,qty,count 5 against a book of 16 (-11)
+transactions.csv,25458,T025457,PL005,warning,qty,count 21 against a book of 9 (+12)
+transactions.csv,26642,T026641,PL007,error,expiry,expiry 2026-02-17 is not after the receipt date
+transactions.csv,26882,T026881,PL012,warning,lot,FEFO drew on a lot past its expiry date; check the shelf
+transactions.csv,27407,T027406,PL009,error,qty,qty 'two' must be a whole number of at least 1
+transactions.csv,32290,T032289,PL003,error,location_id,location 5N-SR is not in locations.csv
+transactions.csv,33347,T033346,PL010,error,uom,CS given; IT1075 is stocked in EA
+transactions.csv,34791,T034790,PL002,error,item_id,item IT9013 is not in items.csv
+transactions.csv,38038,T038037,PL004,warning,item_id,IT1078 has no par row at 4W-MS (non-par stock)
+transactions.csv,38074,T038073,PL009,error,type,"type 'transfer' is not one of issue, return, receipt, count, waste"
+transactions.csv,42552,T042551,PL003,error,location_id,location 5N-SR is not in locations.csv
+transactions.csv,42587,T042585,PL006,error,txn_id,T042585 appears earlier in the file; this row is ignored
+transactions.csv,43561,T043559,PL010,error,uom,CS given; IT1019 is stocked in EA
+transactions.csv,45480,T045477,PL006,error,txn_id,T045477 appears earlier in the file; this row is ignored
+transactions.csv,47111,T047107,PL006,error,txn_id,T047107 appears earlier in the file; this row is ignored
+transactions.csv,47287,T047283,PL007,error,expiry,expiry 2025-09-14 is not after the receipt date
+transactions.csv,48165,T048161,PL009,error,qty,qty '0' must be a whole number of at least 1
+transactions.csv,54144,T054140,PL010,error,uom,CS given; IT1072 is stocked in EA
+transactions.csv,62251,T062247,PL008,error,timestamp,2026-07-01 09:30 is after the as-of date 2026-06-30
+transactions.csv,62252,T062248,PL008,error,timestamp,2026-07-02 09:30 is after the as-of date 2026-06-30
+transactions.csv,62253,T062249,PL008,error,timestamp,2026-07-03 09:30 is after the as-of date 2026-06-30
